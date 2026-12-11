@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJTX97M6NY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MJTX97M6NY');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お仕事のご依頼｜伴走型支援・研修・専用ツール・ホームページ｜HEALTH ARCHI</title>
+  <meta name="description" content="小規模の工務店・建設会社と建設の団体からお受けしている仕事と、金額の目安です。伴走型支援、研修・講習、専用ツールづくり、ホームページ。一級建築士が建設の仕事に合わせて作ります。">
+  <meta property="og:site_name" content="HEALTH ARCHI">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://healtharchi.com/service">
+  <meta property="og:title" content="お仕事のご依頼｜HEALTH ARCHI">
+  <meta property="og:description" content="小規模の工務店・建設会社と建設の団体からお受けしている仕事と、金額の目安です。">
+  <meta property="og:image" content="https://healtharchi.com/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       CSS Variables — HEALTH ARCHI ブランドカラー v1.0
+    ============================================================ */
+    :root {
+      --navy:        #1B2B4B;
+      --navy-deep:   #0E1A2F;
+      --navy-mid:    #263D6B;
+      --copper:      #B5703A;
+      --copper-lt:   #D4925A;
+      --copper-dk:   #8A5228;
+      --copper-btn:  #A05E2C; /* 白文字ボタン専用（コントラスト4.5:1以上） */
+      --blue-mid:    #8BA3C7;
+      --charcoal:    #2C2C2C;
+      --stone:       #6B6863; /* 本文グレー（明色背景でコントラスト5:1以上） */
+      --cream:       #F0EDE8;
+      --silk:        #FAF8F5;
+      --white:       #FFFFFF;
+      --border:      #E8E4DE;
+    }
+
+    /* ============================================================
+       Reset & Base
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 400;
+      color: var(--charcoal);
+      background: var(--white);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { font-family: 'Noto Serif JP', serif; line-height: 1.4; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container       { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+    .container-sm    { max-width: 760px;  margin: 0 auto; padding: 0 28px; }
+
+    /* Section utility */
+    .sec-label {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.3em; color: var(--copper);
+      text-transform: uppercase; margin-bottom: 14px;
+    }
+    .sec-label::before {
+      content: ''; width: 20px; height: 1px; background: var(--copper);
+    }
+    .sec-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 700; color: var(--navy); line-height: 1.45;
+    }
+    .sec-title.on-dark { color: var(--white); }
+    .sec-body {
+      font-size: 1rem; color: var(--stone); line-height: 2; margin-top: 14px;
+    }
+    .nb { display: inline-block; } /* 単語の途中で折り返さないための塊 */
+
+    /* ============================================================
+       NAVIGATION
+    ============================================================ */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(14, 26, 47, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(181,112,58,0.15);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px; max-width: 1080px; margin: 0 auto; padding: 0 28px;
+    }
+    .nav-logo {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--white); letter-spacing: 0.14em;
+    }
+    .nav-logo span { color: var(--copper); }
+    .nav-links {
+      display: flex; align-items: center; gap: 30px;
+    }
+    .nav-links a {
+      font-size: 0.86rem; font-weight: 500;
+      color: rgba(255,255,255,0.85);
+      letter-spacing: 0.07em; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-btn {
+      font-size: 0.78rem; font-weight: 700;
+      color: var(--white); background: var(--copper-btn);
+      padding: 9px 22px; border-radius: 3px;
+      letter-spacing: 0.05em; transition: background 0.2s;
+    }
+    .nav-btn:hover { background: var(--copper-dk); color: var(--white); }
+    .nav-hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 14px; margin: -10px; /* タップ領域44px以上を確保（見た目の位置は不変） */
+    }
+    .nav-hamburger span {
+      width: 22px; height: 2px;
+      background: var(--white); border-radius: 2px; display: block;
+    }
+    .nav-mobile {
+      display: none;
+      background: var(--navy-deep);
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .nav-mobile.open { display: block; }
+    .nav-mobile a {
+      display: block; padding: 14px 28px;
+      font-size: 1rem; color: rgba(255,255,255,0.88);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      transition: color 0.2s;
+    }
+    .nav-mobile a:hover { color: var(--white); }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero {
+      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 55%, #1C3560 100%);
+      min-height: 100vh;
+      display: flex; align-items: center;
+      padding: 130px 0 90px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(139,163,199,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(139,163,199,0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute; bottom: -80px; right: -80px;
+      width: 480px; height: 480px;
+      background: radial-gradient(circle, rgba(181,112,58,0.09) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 14px;
+      margin-bottom: 28px; flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--copper-btn); color: var(--white);
+      font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.18em;
+      padding: 7px 16px; border-radius: 3px;
+    }
+    .hero-eyebrow-text {
+      font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.65);
+    }
+    .hero-h1 {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 700; color: var(--white);
+      line-height: 1.25; letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+    .hero-h1 .accent { color: var(--copper); }
+    .hero-sub {
+      font-size: clamp(1rem, 1.8vw, 1.1rem);
+      color: rgba(255,255,255,0.6);
+      line-height: 1.95; margin-bottom: 48px;
+      max-width: 500px;
+    }
+    .hero-ctas {
+      display: flex; flex-wrap: wrap;
+      gap: 16px; align-items: center; margin-bottom: 64px;
+    }
+    .btn-hero {
+      display: inline-flex; align-items: center;
+      justify-content: center; gap: 10px;
+      background: var(--copper-btn); color: var(--white);
+      font-weight: 700; font-size: 1rem;
+      padding: 18px 38px; border-radius: 4px;
+      letter-spacing: 0.05em; transition: background 0.2s, transform 0.2s;
+    }
+    .btn-hero:hover { background: var(--copper-dk); transform: translateY(-2px); }
+    .btn-hero svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .hero-note {
+      font-size: 0.82rem; color: rgba(255,255,255,0.4);
+      letter-spacing: 0.06em;
+    }
+    .hero-stats {
+      display: flex; gap: 40px; flex-wrap: wrap;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .stat-num {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.7rem; font-weight: 700;
+      color: var(--copper); display: block;
+    }
+    .stat-label {
+      font-size: 0.7rem; color: rgba(255,255,255,0.38);
+      letter-spacing: 0.12em; display: block; margin-top: 2px;
+    }
+
+    /* ============================================================
+       PROBLEM
+    ============================================================ */
+    .problem {
+      background: var(--navy-deep);
+      padding: 96px 0;
+      position: relative; overflow: hidden;
+    }
+    .problem::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--copper), transparent);
+    }
+    .problem-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 2px; margin-top: 52px;
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 8px; overflow: hidden;
+      background: rgba(255,255,255,0.03);
+    }
+    .prob-item {
+      padding: 38px 34px;
+      background: rgba(14,26,47,0.7);
+      transition: background 0.3s;
+    }
+    .prob-item:hover { background: rgba(27,43,75,0.9); }
+    .prob-num {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 2.2rem; font-weight: 700;
+      color: var(--copper-lt); line-height: 1;
+      margin-bottom: 10px;
+    }
+    .prob-title {
+      font-weight: 700; font-size: 0.95rem;
+      color: var(--white); margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+    .prob-text {
+      font-size: 0.845rem; color: rgba(255,255,255,0.43);
+      line-height: 1.85;
+    }
+
+    /* ============================================================
+       CONCEPT
+    ============================================================ */
+    .concept {
+      background: var(--silk);
+      padding: 96px 0;
+    }
+    .concept-layout {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center; margin-top: 52px;
+    }
+    .concept-quote {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.55rem; font-weight: 700;
+      color: var(--navy); line-height: 1.65;
+      border-left: 3px solid var(--copper);
+      padding-left: 22px; margin-bottom: 24px;
+    }
+    .concept-text {
+      font-size: 0.93rem; color: var(--stone);
+      line-height: 2; margin-bottom: 16px;
+    }
+    .concept-card {
+      background: var(--navy);
+      border-radius: 10px; padding: 44px 36px;
+      position: relative; overflow: hidden;
+    }
+    .concept-card::after {
+      content: '';
+      position: absolute; bottom: -50px; right: -50px;
+      width: 180px; height: 180px; border-radius: 50%;
+      background: rgba(181,112,58,0.07);
+    }
+    .card-label {
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.3em; color: var(--copper);
+      text-transform: uppercase; margin-bottom: 28px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .card-label::before { content: ''; width: 16px; height: 1px; background: var(--copper); }
+    .pillars { display: flex; flex-direction: column; gap: 22px; }
+    .pillar { display: flex; gap: 16px; align-items: flex-start; }
+    .pillar-badge {
+      width: 38px; height: 38px; flex-shrink: 0;
+      border: 1px solid rgba(181,112,58,0.28);
+      border-radius: 4px; display: flex;
+      align-items: center; justify-content: center;
+      color: var(--copper); font-size: 0.75rem; font-weight: 700;
+    }
+    .pillar-head {
+      font-weight: 700; color: var(--white);
+      font-size: 0.88rem; margin-bottom: 3px;
+    }
+    .pillar-sub {
+      font-size: 0.78rem; color: rgba(255,255,255,0.42);
+      line-height: 1.65;
+    }
+
+    /* ============================================================
+       JOURNEY
+    ============================================================ */
+    .journey {
+      background: var(--white);
+      padding: 96px 0;
+    }
+    .journey-list {
+      margin-top: 52px;
+      display: flex; flex-direction: column;
+    }
+    .jstep {
+      display: grid; grid-template-columns: 64px 1fr;
+      gap: 22px; position: relative;
+      padding-bottom: 36px;
+    }
+    /* connector line */
+    .jstep:not(:last-child) .jline::after {
+      content: '';
+      position: absolute;
+      left: 30px; top: 64px; bottom: 0;
+      width: 1px; background: var(--border);
+    }
+    .jline { position: relative; }
+    .jdot {
+      width: 64px; height: 64px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.04em; position: relative; z-index: 1;
+    }
+    .jdot-free {
+      background: rgba(139,163,199,0.1);
+      border: 1px solid rgba(139,163,199,0.28);
+      color: var(--blue-mid);
+    }
+    .jdot-paid {
+      background: rgba(181,112,58,0.07);
+      border: 1px solid rgba(181,112,58,0.28);
+      color: var(--copper);
+    }
+    .jdot-core {
+      background: var(--navy);
+      border: 1px solid var(--navy-mid);
+      color: var(--white);
+    }
+    .jcontent { padding-top: 14px; }
+    .jtag {
+      font-size: 0.67rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      margin-bottom: 5px; display: block;
+    }
+    .jtag-free { color: var(--blue-mid); }
+    .jtag-paid { color: var(--copper); }
+    .jname {
+      font-weight: 700; font-size: 1.02rem;
+      color: var(--navy); margin-bottom: 6px;
+    }
+    .jdesc {
+      font-size: 0.87rem; color: var(--stone); line-height: 1.85;
+    }
+    .jprice {
+      display: inline-block; margin-top: 8px;
+      font-weight: 700; font-size: 0.82rem; color: var(--copper);
+      background: rgba(181,112,58,0.06);
+      border: 1px solid rgba(181,112,58,0.16);
+      padding: 3px 10px; border-radius: 3px;
+    }
+    /* Core step highlight */
+    .jcore-box {
+      background: var(--navy);
+      border-radius: 8px; padding: 28px 30px;
+      margin-top: -2px;
+    }
+    .jcore-box .jname { color: var(--white); }
+    .jcore-box .jdesc { color: rgba(255,255,255,0.48); }
+    .jcore-box .jprice {
+      background: rgba(181,112,58,0.14);
+      border-color: rgba(181,112,58,0.3);
+    }
+
+    /* ============================================================
+       LINE CTA
+    ============================================================ */
+    .line-cta {
+      background: linear-gradient(140deg, var(--navy-deep) 0%, var(--navy) 100%);
+      padding: 100px 0;
+      position: relative; overflow: hidden;
+    }
+    .line-cta::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--copper), transparent);
+    }
+    .line-cta::after {
+      content: '';
+      position: absolute; bottom: -120px; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(181,112,58,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .line-inner {
+      position: relative; z-index: 1; text-align: center;
+    }
+    .line-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+      font-weight: 700; color: var(--white);
+      line-height: 1.55; margin-bottom: 14px;
+    }
+    .line-title em { font-style: normal; color: var(--copper); display: inline-block; }
+    .line-sub {
+      font-size: 0.97rem; color: rgba(255,255,255,0.52);
+      line-height: 1.9; margin-bottom: 44px;
+    }
+    .line-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px; padding: 44px;
+      max-width: 540px; margin: 0 auto 32px;
+    }
+    .checklist {
+      list-style: none; text-align: left; margin-bottom: 32px;
+    }
+    .checklist li {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 0.88rem; color: rgba(255,255,255,0.68);
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .chk {
+      width: 18px; height: 18px; flex-shrink: 0;
+      border-radius: 50%;
+      background: rgba(181,112,58,0.12);
+      border: 1px solid rgba(181,112,58,0.28);
+      display: flex; align-items: center; justify-content: center;
+      margin-top: 2px;
+    }
+    .chk::after { content: '✓'; font-size: 0.58rem; color: var(--copper); }
+    .btn-line {
+      display: flex; align-items: center;
+      justify-content: center; gap: 12px;
+      background: var(--copper-btn); color: var(--white);
+      font-weight: 700; font-size: 1rem;
+      padding: 18px 36px; border-radius: 4px; width: 100%;
+      letter-spacing: 0.05em; transition: background 0.2s, transform 0.2s;
+    }
+    .btn-line:hover { background: var(--copper-dk); transform: translateY(-2px); }
+    .line-note-sm {
+      font-size: 0.73rem; color: rgba(255,255,255,0.27);
+      margin-top: 10px; letter-spacing: 0.08em;
+    }
+    .line-alt {
+      font-size: 0.8rem; color: rgba(255,255,255,0.3);
+      letter-spacing: 0.07em; margin-top: 4px;
+    }
+    .line-alt a { color: var(--copper); text-decoration: underline; }
+
+    /* ============================================================
+       ABOUT
+    ============================================================ */
+    .about {
+      background: var(--cream);
+      padding: 96px 0;
+    }
+    .about-layout {
+      display: grid; grid-template-columns: 300px 1fr;
+      gap: 80px; align-items: start; margin-top: 52px;
+    }
+    .photo-sticky { position: sticky; top: 80px; }
+    .photo-wrap {
+      position: relative;
+    }
+    .photo-wrap::before {
+      content: '';
+      position: absolute; top: 14px; right: -14px;
+      bottom: -14px; left: 14px;
+      border: 1px solid rgba(181,112,58,0.3);
+      border-radius: 4px; pointer-events: none;
+    }
+    .photo-wrap img {
+      width: 100%; border-radius: 4px;
+      position: relative; z-index: 1;
+    }
+    .photo-cap {
+      margin-top: 20px; text-align: center;
+    }
+    .photo-name {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.05rem; font-weight: 700; color: var(--navy);
+    }
+    .photo-role {
+      font-size: 0.75rem; color: var(--stone);
+      margin-top: 3px; letter-spacing: 0.1em;
+    }
+    .about-lead {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.45rem; font-weight: 700;
+      color: var(--navy); line-height: 1.6; margin-bottom: 28px;
+    }
+    .about-text {
+      font-size: 0.93rem; color: var(--charcoal);
+      line-height: 2.05; margin-bottom: 18px;
+    }
+    .creds {
+      margin-top: 36px; padding-top: 36px;
+      border-top: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 11px;
+    }
+    .cred {
+      display: flex; align-items: flex-start;
+      gap: 14px; font-size: 0.86rem; color: var(--charcoal);
+    }
+    .cred-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--copper); flex-shrink: 0; margin-top: 7px;
+    }
+
+    /* ============================================================
+       BOOK
+    ============================================================ */
+    .book {
+      background: var(--white);
+      padding: 80px 0;
+      border-top: 1px solid var(--border);
+    }
+    .book-wrap {
+      display: flex; align-items: center; gap: 56px;
+    }
+    .book-cover {
+      flex-shrink: 0; width: 150px;
+    }
+    .book-mock {
+      width: 150px; aspect-ratio: 3/4;
+      background: var(--navy); border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 20px;
+      box-shadow: 8px 8px 24px rgba(0,0,0,0.14);
+    }
+    .book-mock-txt {
+      font-family: 'Noto Serif JP', serif;
+      color: var(--white); font-size: 0.82rem;
+      line-height: 1.6; font-weight: 700;
+    }
+    .book-mock-txt em {
+      display: block; font-style: normal;
+      color: var(--copper); font-size: 0.68rem; margin-top: 8px;
+    }
+    .book-lbl {
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.3em; color: var(--copper);
+      text-transform: uppercase; margin-bottom: 7px;
+    }
+    .book-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.35rem; font-weight: 700;
+      color: var(--navy); margin-bottom: 14px;
+    }
+    .book-text {
+      font-size: 0.88rem; color: var(--stone);
+      line-height: 1.95; margin-bottom: 22px;
+    }
+    .btn-book {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--navy); color: var(--white);
+      font-weight: 700; font-size: 0.84rem;
+      padding: 11px 22px; border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .btn-book:hover { background: var(--navy-mid); }
+
+    /* ============================================================
+       CONTACT
+    ============================================================ */
+    .contact {
+      background: var(--silk);
+      padding: 96px 0;
+    }
+    .contact-head { text-align: center; margin-bottom: 44px; }
+    .contact-form-wrap {
+      background: var(--white);
+      border-radius: 8px; padding: 48px;
+      box-shadow: 0 4px 28px rgba(27,43,75,0.06);
+      max-width: 600px; margin: 0 auto;
+    }
+    .form-row { margin-bottom: 22px; }
+    .form-lbl {
+      display: block; font-size: 0.78rem; font-weight: 700;
+      color: var(--navy); letter-spacing: 0.08em; margin-bottom: 7px;
+    }
+    .form-req { color: var(--copper); margin-left: 3px; }
+    .form-inp, .form-ta {
+      width: 100%; padding: 12px 15px;
+      border: 1px solid var(--border); border-radius: 4px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 0.9rem; color: var(--charcoal);
+      background: var(--silk); transition: border-color 0.2s; outline: none;
+    }
+    .form-inp:focus, .form-ta:focus {
+      border-color: var(--copper); background: var(--white);
+    }
+    .form-ta { resize: vertical; min-height: 120px; }
+    .form-submit {
+      width: 100%; padding: 15px;
+      background: var(--navy); color: var(--white);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 700; font-size: 0.93rem;
+      border: none; border-radius: 4px; cursor: pointer;
+      letter-spacing: 0.08em; transition: background 0.2s, transform 0.2s;
+    }
+    .form-submit:hover { background: var(--navy-mid); transform: translateY(-1px); }
+    .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+    .form-success {
+      text-align: center; padding: 48px 0;
+    }
+    .success-icon {
+      width: 60px; height: 60px; border-radius: 50%;
+      background: rgba(181,112,58,0.08);
+      border: 1px solid rgba(181,112,58,0.2);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 18px; font-size: 1.4rem;
+    }
+    .success-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.15rem; font-weight: 700;
+      color: var(--navy); margin-bottom: 7px;
+    }
+    .success-text { font-size: 0.86rem; color: var(--stone); }
+    .contact-mail {
+      text-align: center; margin-top: 18px;
+      font-size: 0.8rem; color: var(--stone);
+    }
+    .contact-mail a { color: var(--navy); font-weight: 700; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background: var(--navy-deep);
+      padding: 48px 0;
+      border-top: 1px solid rgba(181,112,58,0.15);
+    }
+    .footer-inner {
+      display: flex; flex-direction: column;
+      align-items: center; gap: 18px; text-align: center;
+    }
+    .footer-logo {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--white); letter-spacing: 0.14em;
+    }
+    .footer-logo span { color: var(--copper); }
+    .footer-tagline {
+      font-size: 0.72rem; color: rgba(255,255,255,0.55);
+      letter-spacing: 0.16em;
+    }
+    .footer-links {
+      display: flex; flex-wrap: wrap;
+      justify-content: center; gap: 22px;
+    }
+    .footer-links a {
+      font-size: 0.8rem; color: rgba(255,255,255,0.62);
+      letter-spacing: 0.07em; transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--white); }
+    .footer-copy {
+      font-size: 0.68rem; color: rgba(255,255,255,0.5);
+      letter-spacing: 0.1em;
+    }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+      .concept-layout { grid-template-columns: 1fr; gap: 40px; }
+      .about-layout { grid-template-columns: 1fr; gap: 40px; }
+      .photo-sticky { position: static; }
+      .book-wrap { flex-direction: column; gap: 32px; }
+      .problem-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 540px) {
+      .hero-stats { gap: 22px; }
+      .line-sub { text-align: left; }
+      .line-sub br { display: none; }
+      .hero-ctas { flex-direction: column; align-items: flex-start; }
+      .btn-hero { width: 100%; }
+      .line-card { padding: 30px 22px; }
+      .contact-form-wrap { padding: 30px 22px; }
+      .jstep { grid-template-columns: 48px 1fr; }
+      .jdot { width: 48px; height: 48px; font-size: 0.65rem; }
+    }
+  </style>
+  <style>
+    /* ---- お仕事のご依頼ページだけの部品（色は共通の変数を使う） ---- */
+    .svc-head { background: var(--navy-deep); padding: 132px 0 64px; }
+    .svc-head h1 { font-family: 'Noto Serif JP', serif; font-weight: 700; color: var(--white); font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: 0.06em; margin-bottom: 20px; }
+    .svc-head p { color: rgba(255,255,255,0.78); font-size: 0.98rem; max-width: 720px; line-height: 2; }
+    .svc-who { background: var(--silk); border-bottom: 1px solid var(--border); padding: 44px 0; }
+    .svc-who strong { display: block; color: var(--navy); font-size: 1.06rem; margin-bottom: 12px; }
+    .svc-who p { color: var(--stone); font-size: 0.92rem; max-width: 760px; line-height: 2; }
+    .svc-who .svc-note { margin-top: 16px; color: var(--charcoal); font-weight: 500; }
+    .svc-jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .svc-jump a { font-size: 0.84rem; color: var(--navy); border: 1px solid var(--border); background: var(--white); border-radius: 999px; padding: 8px 16px; transition: border-color .2s; }
+    .svc-jump a:hover { border-color: var(--copper); }
+    .svc-list { padding: 72px 0 40px; }
+    .svc-item { display: grid; grid-template-columns: 1fr 300px; gap: 40px; padding: 44px 0; border-top: 1px solid var(--border); scroll-margin-top: 80px; }
+    .svc-item:first-child { border-top: none; padding-top: 0; }
+    .svc-num { font-size: 0.74rem; font-weight: 700; color: var(--copper); letter-spacing: 0.14em; margin-bottom: 8px; }
+    .svc-item h2 { font-family: 'Noto Serif JP', serif; font-size: 1.5rem; color: var(--navy); margin-bottom: 14px; letter-spacing: 0.04em; }
+    .svc-tag { display: inline-block; font-family: 'Noto Sans JP', sans-serif; font-size: 0.72rem; font-weight: 700; color: var(--copper-dk); border: 1px solid var(--copper-lt); border-radius: 4px; padding: 2px 8px; margin-left: 10px; vertical-align: middle; letter-spacing: 0.04em; }
+    .svc-item p { color: var(--charcoal); font-size: 0.95rem; line-height: 2; }
+    .svc-item ul { margin-top: 16px; list-style: none; }
+    .svc-item li { color: var(--stone); font-size: 0.9rem; line-height: 1.9; padding-left: 1.1em; position: relative; }
+    .svc-item li::before { content: ''; position: absolute; left: 0; top: 0.85em; width: 6px; height: 1px; background: var(--copper); }
+    .svc-price { background: var(--silk); border: 1px solid var(--border); border-radius: 8px; padding: 24px; align-self: start; }
+    .svc-price .yen { font-family: 'Noto Serif JP', serif; font-size: 1.45rem; font-weight: 700; color: var(--navy); line-height: 1.5; }
+    .svc-price .yen small { font-size: 0.82rem; font-weight: 400; color: var(--stone); font-family: 'Noto Sans JP', sans-serif; }
+    .svc-price .cond { margin-top: 12px; font-size: 0.82rem; color: var(--stone); line-height: 1.9; }
+    .svc-price a.more { display: inline-block; margin-top: 14px; font-size: 0.86rem; font-weight: 700; color: var(--copper-dk); border-bottom: 1px solid var(--copper-lt); }
+    .svc-end { background: var(--cream); padding: 64px 0; text-align: center; }
+    .svc-end p { color: var(--charcoal); font-size: 0.98rem; line-height: 2; margin-bottom: 28px; }
+    @media (max-width: 860px) {
+      .svc-item { grid-template-columns: 1fr; gap: 22px; padding: 36px 0; }
+      .svc-head { padding: 108px 0 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">HEALTH <span>ARCHI</span></a>
+      <div class="nav-links">
+        <a href="/">トップページ</a>
+        <a href="/tools">実験室</a>
+        <a href="/shacho">社長様へ</a>
+        <a href="/#about">代表について</a>
+        <a href="/#contact" class="nav-btn" style="color:#fff;">相談する</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger" role="button" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/#contact" onclick="closeNav()">相談する</a>
+      <a href="/" onclick="closeNav()">トップページ</a>
+      <a href="/tools" onclick="closeNav()">実験室（無料ツール）</a>
+      <a href="/shacho" onclick="closeNav()">社長様へ</a>
+      <a href="/#about" onclick="closeNav()">代表について</a>
+    </div>
+  </nav>
+
+  <header class="svc-head">
+    <div class="container">
+      <h1>お仕事のご依頼</h1>
+      <p>設計と現場監督を17年やってきた一級建築士が、建設の仕事に合わせて AI の道具と仕組みを作ります。</p>
+    </div>
+  </header>
+
+  <section class="svc-who">
+    <div class="container">
+      <strong>主にお受けしているのは、小規模の工務店・建設会社と、建設の団体です。</strong>
+      <p>仕組みは、会社のパソコンに入れた AI（Claude Code・Codex など）を使って作ります。AI に読ませた内容は、AI の会社のサーバーへ送られます。どの情報を AI に渡してよいかは、最初に一緒に決めます。大きな組織の決まりに合わせた情報の守りが要る場合は、お受けできるかを先に確かめ、専門の会社の費用を含めて別途お見積りします。</p>
+      <p class="svc-note">金額は目安です。内容と規模を伺ってからお見積りします（表示は税抜です）。</p>
+      <div class="svc-jump">
+        <a href="#bansou">伴走型支援</a>
+        <a href="#kenshu">研修・講習</a>
+        <a href="#tool">専用ツールづくり</a>
+        <a href="#hp">ホームページ</a>
+        <a href="#tebiki">標準施工手引き書づくり</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-list">
+    <div class="container">
+
+      <article class="svc-item" id="bansou">
+        <div>
+          <div class="svc-num">01</div>
+          <h2>伴走型支援<span class="svc-tag">中心の仕事</span></h2>
+          <p>毎週の打合せで仕事の流れと困りごとを伺い、会社に合う道具と仕組みを作ってお渡しします。使いながら合わない所を直し、社員の方が自分で回せる所まで一緒に進めます。</p>
+          <ul>
+            <li>進め方：週1回の打合せ（Zoom / Google Meet）と、文字でのやり取り</li>
+            <li>期間：6か月から</li>
+            <li>月額に含む物：毎週の打合せ、道具と仕組みづくり、お渡しした後の直し</li>
+            <li>新しくお受けできるのは、あと1社です</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <div class="yen">月20万円から</div>
+          <a class="more" href="/shacho">伴走型支援をくわしく見る →</a>
+        </div>
+      </article>
+
+      <article class="svc-item" id="kenshu">
+        <div>
+          <div class="svc-num">02</div>
+          <h2>研修・講習</h2>
+          <p>工務店・建設会社の社員の方、建設の団体の会員の方に向けた、AI の使い方の講習です。見積、工程表、書類づくりなど、建設の仕事の場面で実際に動かしながら進めます。</p>
+          <ul>
+            <li>形：半日（3時間ほど）を基本に、内容と人数を伺って決めます</li>
+            <li>場所：オンライン、または会場</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <div class="yen">半日 10万円から</div>
+          <div class="cond">資料の準備を含みます。会場の時は、交通費だけ別にいただきます。</div>
+        </div>
+      </article>
+
+      <article class="svc-item" id="tool">
+        <div>
+          <div class="svc-num">03</div>
+          <h2>専用ツールづくり</h2>
+          <p>会社のいまのやり方に合わせた道具を、1本から作ります。工程表、見積、部材の拾い、仕様決めの記録など、伺った困りごとに合わせます。作った道具の一部は<a href="/tools" style="color:var(--copper-dk);border-bottom:1px solid var(--copper-lt);">実験室</a>で公開しているので、先に触っていただけます。</p>
+          <ul>
+            <li>進め方：困りごとを伺う → 完成の形を1枚で確かめる → 作ってお渡し → 使いながら直す</li>
+            <li>お渡しから1か月の間の直しは、料金に含みます</li>
+            <li>その後の手入れは、月ごとの契約で承ります</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <div class="yen">1本 10〜30万円<small> が目安</small></div>
+          <div class="cond">例：工事を選ぶと工程表ができる道具1つで、10万円から。<br>仕事全体を1つにまとめる大きな道具と、情報の守りを専門の会社に頼む必要がある道具は、別途お見積りします。<br>伴走型支援の会社は、別の料金でお受けします。</div>
+        </div>
+      </article>
+
+      <article class="svc-item" id="hp">
+        <div>
+          <div class="svc-num">04</div>
+          <h2>ホームページ</h2>
+          <p>会社の考えと仕事を伺い、文と形にして、ホームページを作ります。作った後は、社長やご担当の方が自分の言葉で直していける形でお渡しします。サイトもドメインも会社の物で、制作会社へ毎月払う管理費は要りません（ドメインとサーバーの実費はかかります）。</p>
+          <ul>
+            <li>進め方：聞き取り → 文と構成の案 → 制作 → 直し方をお伝えしてお渡し</li>
+            <li>お渡しした後の文や写真の直しは、会社で行っていただきます</li>
+            <li>見本：型の違う工務店のホームページを10作りました（架空の会社の見本です）</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <div class="yen">40万円から</div>
+          <div class="cond">1枚で読み切れる形のホームページの場合。写真と、文の元になるお話は会社からいただきます。ページを分ける場合や、写真をこちらで用意する場合は変わります。</div>
+          <a class="more" href="/mihon-hp/">見本を見る →</a>
+        </div>
+      </article>
+
+      <article class="svc-item" id="tebiki">
+        <div>
+          <div class="svc-num">05</div>
+          <h2>標準施工手引き書づくり<span class="svc-tag">準備中</span></h2>
+          <p>会社の標準の納まりと施工の決まりを、図入りの1冊にまとめます。工事ごとの選択肢から会社のやり方を選んでいただき、会社名の入った手引き書に仕上げます。新しい社員や協力業者に渡す資料として使えます。</p>
+          <ul>
+            <li>対象：木造住宅</li>
+            <li>ただいま準備中です。ご興味のある方は、先にご相談ください</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <div class="yen">30万円から<small>（予定）</small></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="svc-end">
+    <div class="container">
+      <p>どれに当たるか分からない時も、そのままご相談ください。<br>最初のご相談は無料です（オンライン・60分まで）。</p>
+      <a href="/#contact" class="btn-book">相談する →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">HEALTH <span>ARCHI</span></div>
+        <div class="footer-tagline">AIは効率を、人は感動を。</div>
+        <div class="footer-links">
+          <a href="/">トップページ</a>
+          <a href="/tools">実験室</a>
+          <a href="/shacho">社長様へ</a>
+          <a href="/mondai-map">困りごとマップ</a>
+          <a href="/diagnosis">立場別診断</a>
+          <a href="https://line.me/R/ti/p/@045hrvke" target="_blank" rel="noopener">LINE登録 ↗</a>
+          <a href="/#contact">お問い合わせ</a>
+        </div>
+        <div class="footer-copy">© 2026 HEALTH ARCHI. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMobile = document.getElementById('navMobile');
+    hamburger.addEventListener('click', () => navMobile.classList.toggle('open'));
+    function closeNav() { navMobile.classList.remove('open'); }
+  </script>
+<script>
+/* HEALTH ARCHI: LINE誘導クリックを計測（キーイベント候補 line_click） */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href*="line.me"]');
+  if(a && typeof gtag === 'function'){ gtag('event','line_click'); }
+}, true);
+</script>
+</body>
+</html>

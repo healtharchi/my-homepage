@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>軒先工務店|高知・雨宮浜町 深い軒と土佐漆喰の家</title>
+<meta name="description" content="高知県安芸郡雨宮浜町の大工の店。年の雨量 3,100mm、台風の通り道で、軒の出 1.2m・土佐漆喰・水切り瓦の家を年に 5 棟建てる。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M2 14L22 5l8 3%27 fill=%27none%27 stroke=%27%231B2327%27 stroke-width=%274%27/%3E%3Ccircle cx=%274%27 cy=%2722%27 r=%273%27 fill=%27%232F8674%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-rain="2">
+<a class="skip" href="#main">本文へ</a>
+
+<canvas class="rain" id="rain" aria-hidden="true"></canvas>
+
+<header class="hd">
+  <a class="hd-logo" href="#top" aria-label="軒先工務店 ページの先頭へ">
+    <svg viewBox="0 0 44 28" width="44" height="28" aria-hidden="true"><path d="M2 12 L30 3 L42 7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M2 12h12" stroke="currentColor" stroke-width="3"/><path d="M10 13v13" stroke="currentColor" stroke-width="2"/><circle cx="3" cy="16" r="1.6" class="logo-drop"/></svg>
+    <span class="hd-name">軒先工務店</span>
+    <span class="hd-sub">高知・雨宮浜町</span>
+  </a>
+  <div class="hd-right">
+    <div class="sw" role="group" aria-label="ページに降る雨の強さ">
+      <button type="button" data-rain="1" aria-pressed="false">小雨</button>
+      <button type="button" data-rain="2" aria-pressed="true">本降り</button>
+      <button type="button" data-rain="3" aria-pressed="false">台風</button>
+    </div>
+    <a class="hd-cta" href="#soudan">相談<span class="hd-cta-l">する</span></a>
+    <p class="hd-tank" aria-hidden="true">雨水 <b class="mono" id="tankL2">0</b><span class="mono">L</span></p>
+    <button class="hd-menu" type="button" aria-expanded="false" aria-controls="nav">目次</button>
+  </div>
+</header>
+
+<div class="toi">
+  <div class="toi-pipe" aria-hidden="true"><div class="toi-water"></div><div class="toi-flow"></div></div>
+  <div class="toi-joints"></div>
+  <div class="tank" aria-hidden="true">
+    <div class="tank-body"><div class="tank-water"></div></div>
+    <p class="tank-num"><b class="mono" id="tankL">0</b><span class="mono"> L</span></p>
+  </div>
+</div>
+
+<nav class="nav" id="nav" aria-label="ページ内の目次">
+  <ol>
+    <li><a href="#top"><span class="mono">00</span>表紙</a></li>
+    <li><a href="#noki"><span class="mono">01</span>軒</a></li>
+    <li><a href="#jikken"><span class="mono">02</span>実験</a></li>
+    <li><a href="#osamari"><span class="mono">03</span>納まり</a></li>
+    <li><a href="#ie"><span class="mono">04</span>建てた家</a></li>
+    <li><a href="#dandori"><span class="mono">05</span>段取り</a></li>
+    <li><a href="#kaisha"><span class="mono">06</span>会社</a></li>
+    <li><a href="#soudan"><span class="mono">07</span>相談</a></li>
+  </ol>
+</nav>
+
+<main id="main">
+
+<!-- 00 表 -->
+<section class="hero" id="top" aria-labelledby="hero-name">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="hero-in noki" data-noki="drip">
+    <div class="hero-text">
+      <p class="hero-place"><span>高知県 安芸郡 雨宮浜町</span><span class="mono">年の雨量 3,100mm</span></p>
+      <h1 class="hero-name" id="hero-name"><span>軒先工務店</span></h1>
+      <p class="hero-copy"><span class="nb">軒を二尺</span><span class="nb">のばした壁は、</span><br><span class="nb">塗り直しが</span><span class="nb">十年おそい。</span></p>
+      <p class="hero-lead">台風の通り道で、深い軒と土佐漆喰の家を建てる大工の店。新築は年に 5 棟。雨漏りの直しも受ける。</p>
+    </div>
+    <figure class="hero-ph ph">
+      <img src="img/hero.jpg" width="1600" height="900" alt="雨の日の瓦屋根の平屋を正面から。板張りの深い軒の下に、板の玄関戸と4枚のガラス戸。手前の砂利が濡れている" fetchpriority="high">
+    </figure>
+    <a class="cue" href="#noki"><span class="cue-line" aria-hidden="true"></span>下へ</a>
+  </div>
+</section>
+
+<!-- 01 軒 -->
+<section class="sec sec-noki" id="noki" aria-labelledby="h-noki">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">01</span>軒</p>
+    <h2 class="h2" id="h-noki"><span class="nb">雨宮浜の家は、</span><br><span class="nb">軒の短い</span><span class="nb">壁から傷む。</span></h2>
+    <div class="noki-grid">
+      <div class="noki-text">
+        <p>雨宮浜には年に 3,100mm の雨が降る。東京のおよそ二倍。台風の雨は横から来て、屋根より先に壁を叩く。</p>
+        <p>1979 年から町の雨漏りを直してきた。壁の割れと雨じみは、軒の短い面から先に出る。軒の出 30cm の壁は、90cm の壁より十年早く塗り直しが来た。</p>
+        <p>軒は、年に百日あまり降る雨から壁を守る。だから軒を 1.2m 出す。台風の横なぐりは軒では止まらない。そこで水切り瓦で壁を流れる水を切り、台風の前にはガラス戸の外へ杉の板戸を建て込み、漆喰を厚く塗る。</p>
+      </div>
+      <figure class="noki-ph ph noki-thin" data-noki="drip" style="aspect-ratio:4/3">
+        <img src="img/noki.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="軒の角を下から見上げたところ。濡れた瓦の端に銅の雨樋と鎖樋、板張りの軒裏、白い漆喰の妻の壁に水切り瓦">
+        <figcaption>銅の雨樋と鎖樋。瓦は濡れても、板張りの軒裏の下の壁は白いまま。</figcaption>
+      </figure>
+    </div>
+    <ol class="itamu">
+      <li><span class="mono">1</span><b>窓の下の角</b>サッシの下端から回った水が、柱の根もとに溜まる。</li>
+      <li><span class="mono">2</span><b>壁と基礎の境目</b>地面ではね返った雨が、土台を濡らし続ける。</li>
+      <li><span class="mono">3</span><b>軒の短い妻の壁</b>南西の風を正面に受け、漆喰が先に割れる。</li>
+      <li><span class="mono">4</span><b>谷の樋</b>落ち葉で詰まり、あふれた水が天井へ回る。</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 実験 -->
+<section class="sec sec-jikken" id="jikken" aria-labelledby="h-jikken">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">02</span>実験</p>
+    <h2 class="h2" id="h-jikken"><span class="nb">軒の出と風で、</span><br><span class="nb">壁の濡れる</span><span class="nb">高さが決まる。</span></h2>
+    <div class="exp">
+      <figure class="exp-fig">
+        <svg class="exp-svg" id="expSvg" viewBox="0 -60 500 460" role="img" aria-labelledby="expTitle">
+          <title id="expTitle">家の断面図。軒の出と風の強さで、外壁の濡れる高さが変わる</title>
+          <defs>
+            <clipPath id="airClip"><path id="airPath" d=""/></clipPath>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v8" stroke="#1B2327" stroke-width="1" opacity=".45"/></pattern>
+          </defs>
+          <g class="exp-rain" clip-path="url(#airClip)" id="expRain"></g>
+          <path id="shadowLine" class="exp-shadow" d=""/>
+          <rect class="exp-ground" x="0" y="360" width="500" height="40"/>
+          <path class="exp-groundline" d="M0 360H500"/>
+          <rect class="exp-found" x="260" y="300" width="15" height="60"/>
+          <rect class="exp-found-in" x="275" y="345" width="225" height="15"/>
+          <rect class="exp-wall" x="260" y="60" width="15" height="240"/>
+          <path class="exp-floor" d="M275 300H440"/>
+          <rect id="wetRect" class="exp-wet" x="256" y="360" width="6" height="0"/>
+          <rect id="wetFound" class="exp-wet-found" x="260" y="360" width="15" height="0"/>
+          <path id="soffit" class="exp-soffit" d=""/>
+          <path id="roof" class="exp-roof" d=""/>
+          <path id="roofBreak" class="exp-break" d=""/>
+          <circle id="gutter" class="exp-gutter" cx="0" cy="0" r="5"/>
+          <g class="exp-dim">
+            <path id="dimD" d=""/>
+            <rect id="dimDBg" class="exp-tbg" x="0" y="0" width="0" height="0"/>
+            <text id="dimDText" x="0" y="0" text-anchor="middle"></text>
+            <path id="dimH" d=""/>
+            <text id="dimHText" x="0" y="0"></text>
+            <path d="M488 60V360" class="exp-dim-thin"/><path d="M482 60H494" class="exp-dim-thin2"/>
+            <text x="478" y="180" text-anchor="middle" transform="rotate(-90 478 180)" class="exp-dim-small" id="hText">軒先の軒裏 3.0m</text>
+          </g>
+          <text x="300" y="384" class="exp-dim-small">地面</text>
+        </svg>
+        <figcaption>雨はまっすぐ一定の角度で落ちるとした。実際は軒の下で風が巻き、地面からのはね返りもある。</figcaption>
+      </figure>
+
+      <div class="exp-ctl">
+        <div class="knob">
+          <label for="rngD">軒の出</label>
+          <output class="mono" id="outD" for="rngD">1.2 m</output>
+          <input type="range" id="rngD" min="0.3" max="1.5" step="0.1" value="1.2" aria-valuetext="1.2メートル">
+          <p class="knob-scale mono" aria-hidden="true"><span>0.3</span><span>1.5 m</span></p>
+        </div>
+        <div class="knob">
+          <label for="rngW">風</label>
+          <output class="mono" id="outW" for="rngW">ふだんの雨 2 m/s</output>
+          <input type="range" id="rngW" min="1" max="3" step="1" value="1" aria-valuetext="ふだんの雨 風速2メートル">
+          <p class="knob-scale" aria-hidden="true"><span>ふだんの雨</span><span>吹き降り</span><span>台風</span></p>
+        </div>
+        <div class="exp-res" aria-live="polite">
+          <p class="exp-res-label">外壁が濡れる高さ(地面から)</p>
+          <p class="exp-res-num"><b class="mono" id="resH">0.00</b><span class="mono">m</span></p>
+          <p class="exp-res-sub" id="resSub">壁は濡れない(0%)</p>
+        </div>
+        <p class="exp-formula mono" id="formula">3.00 − 1.20 × 6 ÷ 2 = −0.60 → 0</p>
+        <p class="exp-note">濡れる高さ = 軒の高さ − 軒の出 × 雨粒の落ちる速さ ÷ 風速。雨粒は 6m/s と置いた(大粒は 9m/s)。雨の傾き(真下から)は <span class="mono" id="resA">18.4°</span>。</p>
+      </div>
+    </div>
+
+    <div class="ryou">
+      <div class="ryou-head">
+        <h3 class="h3">雨宮浜の月ごとの雨量<span class="mono">合計 3,100mm(平年の値・架空)</span></h3>
+        <p class="ryou-lead">屋根 100㎡ に落ちる雨は、年に 310 トン。いちばん多いのは 9 月の台風。</p>
+      </div>
+      <ol class="ryou-bars" id="bars">
+        <li data-mm="70"><span class="bar"><span class="bar-w"></span></span><b class="mono">70</b><span>1月</span></li>
+        <li data-mm="110"><span class="bar"><span class="bar-w"></span></span><b class="mono">110</b><span>2月</span></li>
+        <li data-mm="190"><span class="bar"><span class="bar-w"></span></span><b class="mono">190</b><span>3月</span></li>
+        <li data-mm="250"><span class="bar"><span class="bar-w"></span></span><b class="mono">250</b><span>4月</span></li>
+        <li data-mm="290"><span class="bar"><span class="bar-w"></span></span><b class="mono">290</b><span>5月</span></li>
+        <li data-mm="420"><span class="bar"><span class="bar-w"></span></span><b class="mono">420</b><span>6月</span></li>
+        <li data-mm="360"><span class="bar"><span class="bar-w"></span></span><b class="mono">360</b><span>7月</span></li>
+        <li data-mm="380"><span class="bar"><span class="bar-w"></span></span><b class="mono">380</b><span>8月</span></li>
+        <li data-mm="450"><span class="bar"><span class="bar-w"></span></span><b class="mono">450</b><span>9月</span></li>
+        <li data-mm="270"><span class="bar"><span class="bar-w"></span></span><b class="mono">270</b><span>10月</span></li>
+        <li data-mm="160"><span class="bar"><span class="bar-w"></span></span><b class="mono">160</b><span>11月</span></li>
+        <li data-mm="150"><span class="bar"><span class="bar-w"></span></span><b class="mono">150</b><span>12月</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 納まり -->
+<section class="sec sec-osamari" id="osamari" aria-labelledby="h-osamari">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">03</span>納まり</p>
+    <h2 class="h2" id="h-osamari"><span class="nb">土佐漆喰 15mm、</span><br><span class="nb">水切り瓦 3 段、</span><span class="nb">基礎 600mm。</span></h2>
+    <div class="osa">
+      <figure class="osa-ph ph noki-thin" data-noki="drip" style="aspect-ratio:4/3">
+        <img src="img/kabe.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="白い漆喰の壁と水切り瓦を近くから見たところ。横に3段並んだ瓦の下に影が落ちている">
+        <figcaption>水切り瓦。壁を伝って下りる雨を、段ごとに外へ切る。</figcaption>
+      </figure>
+      <dl class="osa-list">
+        <div class="osa-big"><dt>軒の出</dt><dd><b class="mono">1.2<small>m</small></b>雨の来る南の面。北も 0.9m 出す。</dd></div>
+        <div><dt>土佐漆喰の塗り厚</dt><dd><b class="mono">15<small>mm</small></b>石灰は南国市稲生の物。稲わらを半年ねかせて混ぜ、糊は使わない。</dd></div>
+        <div><dt>水切り瓦</dt><dd><b class="mono">3<small>段</small></b>雨の当たる妻の壁に 3 段。</dd></div>
+        <div><dt>屋根の勾配</dt><dd><b class="mono">5<small>寸</small></b>10 進んで 5 上がる。瓦は全数を釘とねじで留める。</dd></div>
+        <div class="osa-big"><dt>基礎の高さ</dt><dd><b class="mono">600<small>mm</small></b>地面ではね返った雨を、土台まで届かせない。</dd></div>
+        <div><dt>土佐桧の柱</dt><dd><b class="mono">135<small>mm 角</small></b>嶺北の山で伐り、1 年寝かせてから刻む。</dd></div>
+        <div><dt>耐風・耐震</dt><dd><b class="mono">2<small>・</small>3</b>耐風等級 2、耐震等級 3。全棟で計算書を付ける。</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 04 建てた家 -->
+<section class="sec sec-ie" id="ie" aria-labelledby="h-ie">
+  <div class="noki ie-head" data-noki="drip">
+    <p class="sec-no"><span class="mono">04</span>建てた家</p>
+    <h2 class="h2" id="h-ie"><span class="nb">東浦の高台から</span><span class="nb">柚ノ谷まで、</span><br><span class="nb">建てた家を六軒。</span></h2>
+  </div>
+  <div class="works">
+    <article class="work w1 noki-thin" data-noki="drip">
+      <div class="ph" style="aspect-ratio:4/3"><img src="img/work1.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="海を見下ろす高台の2階建て。瓦屋根で、窓の雨戸はすべて閉めてある。空は曇り、砂利が濡れている"></div>
+      <h3><button type="button" class="work-btn" data-work="1">東浦の高台の家</button></h3>
+      <p class="work-meta mono">雨宮浜町 東浦|2019年|延床 118㎡</p>
+      <p class="work-one">海を見下ろす高台。南西の風を正面に受けるので、窓は全部に雨戸を付けた。</p>
+    </article>
+    <article class="work w2 noki-thin" data-noki="drip">
+      <div class="ph" style="aspect-ratio:3/4"><img src="img/work2.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="高い基礎の上の玄関と、濡れた石段。板張りの深い庇が玄関の前を覆っている"></div>
+      <h3><button type="button" class="work-btn" data-work="2">中町の家</button></h3>
+      <p class="work-meta mono">雨宮浜町 中町|2021年|延床 92㎡</p>
+      <p class="work-one">海に下る斜面の家。高い基礎の上の玄関へ、石段を据えた。</p>
+    </article>
+    <article class="work w3 noki-thin" data-noki="drip">
+      <div class="ph" style="aspect-ratio:4/3"><img src="img/work3.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="雨上がりの晴れた日の平屋。軒の下の白い壁にうすい影、右手前に青い実の付いた柚子の木"></div>
+      <h3><button type="button" class="work-btn" data-work="3">柚ノ谷の平屋</button></h3>
+      <p class="work-meta mono">安芸郡 柚ノ谷|2016年|延床 104㎡</p>
+      <p class="work-one">雨上がりの晴れ間。軒は、夏の日ざしも切る。</p>
+    </article>
+    <article class="work w4 noki-thin" data-noki="drip">
+      <div class="ph" style="aspect-ratio:4/3"><img src="img/work4.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="板張りの天井の居間。畳に低い座卓、大きなガラス戸の外は雨の庭"></div>
+      <h3><button type="button" class="work-btn" data-work="4">奥ノ谷の家</button></h3>
+      <p class="work-meta mono">安芸郡 奥ノ谷|2023年|延床 126㎡</p>
+      <p class="work-one">居間は畳。天井は板張りにした。</p>
+    </article>
+    <article class="work w5 noki-thin" data-noki="drip">
+      <div class="ph" style="aspect-ratio:4/3"><img src="img/engawa.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="雨の日の縁側を内側から見たところ。板の床の横に大きなガラス戸、その向こうに濡れた中庭"></div>
+      <h3><button type="button" class="work-btn" data-work="5">北川筋の家</button></h3>
+      <p class="work-meta mono">安芸郡 北川筋|2022年|延床 98㎡</p>
+      <p class="work-one">中庭に沿った板の縁側。ガラス越しに、庭が濡れていくのを見る。</p>
+    </article>
+    <article class="work w6 noki-thin" data-noki="drip">
+      <div class="ph ph-draw" style="aspect-ratio:4/3">
+        <svg viewBox="0 0 400 300" role="img" aria-label="西浜の家の東立面図(妻側)。三角の妻の壁に水切り瓦が3段と腰窓が1つ。軒の出は左の南が1.2m、右の北が0.9m。南の軒先の軒裏は地面から3m">
+          <text x="10" y="22" class="dr-t">西浜の家 東立面(妻側)</text>
+          <path class="dr-thin" d="M8 270H392"/>
+          <path class="dr" d="M80 270V248.4H342.08V270"/>
+          <path class="dr" d="M80 248.4V140.4L211.04 74.88L342.08 140.4V248.4"/>
+          <path class="dr" d="M36.8 162L211.04 74.88L374.48 156.6V147.6L211.04 65.88L36.8 153Z"/>
+          <path class="dr-tile" d="M84 165.6H338.08M84 144H338.08M127.2 118.8H294.88"/>
+          <path class="dr" d="M180.62 216V176.4H241.46V216Z"/>
+          <text x="88" y="240" class="dr-s">南</text>
+          <text x="334.08" y="240" text-anchor="end" class="dr-s">北</text>
+          <path class="dr-dim" d="M36.8 147V102M80 136.4V102M36.8 108H80"/>
+          <text x="58.4" y="92" text-anchor="middle" class="dr-t">1,200</text>
+          <path class="dr-dim" d="M374.48 141.6V102M342.08 136.4V102M342.08 108H374.48"/>
+          <text x="358.28" y="92" text-anchor="middle" class="dr-t">900</text>
+          <path class="dr-dim" d="M80 272V280M342.08 272V280M80 276H342.08"/>
+          <text x="211.04" y="296" text-anchor="middle" class="dr-t">7,280</text>
+          <path class="dr-dim" d="M14 270V162M8 270H20M8 162H34.8"/>
+          <text x="38" y="216" text-anchor="middle" transform="rotate(-90 38 216)" class="dr-t">軒先</text><text x="60" y="216" text-anchor="middle" transform="rotate(-90 60 216)" class="dr-t">3,000</text>
+          <path class="dr-dim" d="M350 270V248.4M345.08 248.4H356M344 270H356"/>
+          <text x="354" y="243.4" class="dr-t">600</text>
+          <path class="dr-dim" d="M168 83.4h20v-10"/>
+          <text x="164" y="81.4" text-anchor="end" class="dr-t">5/10</text>
+        </svg>
+      </div>
+      <h3><button type="button" class="work-btn" data-work="6">西浜の家</button></h3>
+      <p class="work-meta mono">雨宮浜町 西浜|2026年|延床 110㎡</p>
+      <p class="work-one">写真はまだ撮っていない。今は図面で見てほしい。</p>
+    </article>
+  </div>
+
+  <template id="work-1">
+    <p class="d-meta mono">雨宮浜町 東浦|2019年 完成|延床 118㎡|木造 2 階建て</p>
+    <h3 class="d-title">東浦の高台の家</h3>
+    <dl class="d-spec"><div><dt>屋根</dt><dd>瓦。2 階の屋根と 1 階の下屋</dd></div><div><dt>雨戸</dt><dd>全部の窓</dd></div><div><dt>壁</dt><dd>土佐漆喰</dd></div></dl>
+    <p>海を見下ろす高台。南西の風が、遮る物なしに当たる。台風の夜は窓ガラスが鳴る土地だ。</p>
+    <p>敷地の線が近く、2 階の軒は 45cm しか出せなかった。そのぶん水切り瓦の代わりに 1 階のまわりへ下屋を回し、窓には全部、雨戸を付けた。</p>
+  </template>
+  <template id="work-2">
+    <p class="d-meta mono">雨宮浜町 中町|2021年 完成|延床 92㎡|木造 平屋</p>
+    <h3 class="d-title">中町の家</h3>
+    <dl class="d-spec"><div><dt>基礎</dt><dd>斜面に合わせて高く</dd></div><div><dt>庇</dt><dd>玄関の前に深く。軒裏は板張り</dd></div><div><dt>石段</dt><dd>割り肌の石</dd></div></dl>
+    <p>海に下る斜面に建つ。大雨の日は山側から水が下りてくるので、基礎を高くして、玄関を地面から離した。玄関までは割り肌の石段。濡れても滑りにくい。</p>
+    <p>玄関の庇は深くした。傘をたたむ間も濡れない奥行き。石は濡れると色が変わるので、雨の日に来た人には段差がよく見える。</p>
+  </template>
+  <template id="work-3">
+    <p class="d-meta mono">安芸郡 柚ノ谷|2016年 完成|延床 104㎡|木造 平屋</p>
+    <h3 class="d-title">柚ノ谷の平屋</h3>
+    <dl class="d-spec"><div><dt>軒の出</dt><dd>0.9m</dd></div><div><dt>屋根</dt><dd>瓦 5 寸勾配</dd></div><div><dt>庭</dt><dd>柚子の木</dd></div></dl>
+    <p>山あいの柚子の産地。海沿いより雨は少し少ないが、夏の日ざしは強い。妻は風下の東なので水切り瓦は付けず、玄関の段を減らすため基礎は 400 にした。</p>
+    <p>庭の柚子の木は、施主のお父さんが植えた物。建てる前からあったので、軒先がかからない所まで家を下げた。</p>
+  </template>
+  <template id="work-4">
+    <p class="d-meta mono">安芸郡 奥ノ谷|2023年 完成|延床 126㎡|木造 平屋</p>
+    <h3 class="d-title">奥ノ谷の家</h3>
+    <dl class="d-spec"><div><dt>天井</dt><dd>板張り</dd></div><div><dt>居間</dt><dd>畳</dd></div><div><dt>建具</dt><dd>庭に面した大きなガラス戸</dd></div></dl>
+    <p>居間は畳にして、低い座卓を置く暮らし。天井は板張りにした。</p>
+    <p>庭に面して、床から天井近くまでのガラス戸を 4 枚。雨の庭が、座ったままの目の高さで見える。</p>
+  </template>
+  <template id="work-5">
+    <p class="d-meta mono">安芸郡 北川筋|2022年 完成|延床 98㎡|木造 平屋</p>
+    <h3 class="d-title">北川筋の家</h3>
+    <dl class="d-spec"><div><dt>縁側</dt><dd>中庭に沿って</dd></div><div><dt>床</dt><dd>板張り、油で仕上げ</dd></div><div><dt>建具</dt><dd>大きなガラス戸</dd></div></dl>
+    <p>中庭を囲む平屋。縁側は庭の側をガラス戸にして、雨の日も明るい廊下にした。向かいの棟は隣地に寄せたので、軒は浅い。</p>
+    <p>床板は、戸を開けて雨が吹き込んでも拭けば済むよう、油を塗って仕上げた。</p>
+  </template>
+  <template id="work-6">
+    <p class="d-meta mono">雨宮浜町 西浜|2026年 完成|延床 110㎡|木造 平屋</p>
+    <h3 class="d-title">西浜の家</h3>
+    <dl class="d-spec"><div><dt>軒の出</dt><dd>南 1.2m・北 0.9m</dd></div><div><dt>基礎の高さ</dt><dd>600mm</dd></div><div><dt>水切り瓦</dt><dd>妻の壁に 3 段</dd></div></dl>
+    <p>2026 年 11 月に引き渡した、いちばん新しい家。写真はまだ撮っていない。</p>
+    <p>軒の出は南 1.2m、北 0.9m。妻の壁に水切り瓦 3 段。南の軒先の軒裏は地面から 3.0m、基礎 600mm。</p>
+  </template>
+</section>
+
+<!-- 05 段取り -->
+<section class="sec sec-dandori" id="dandori" aria-labelledby="h-dandori">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">05</span>段取り</p>
+    <h2 class="h2" id="h-dandori"><span class="nb">上棟は梅雨の前。</span><br><span class="nb">台風の季節は、</span><span class="nb">中の仕事。</span></h2>
+    <p class="dan-lead">下は、8 月に相談に来た家の例。ほかの棟は、上棟が梅雨と台風に掛からないよう月をずらす。</p>
+    <ol class="dan">
+      <li><p class="dan-when mono">8月<span>2〜3 週</span></p><h3>事務所の軒の下で話す</h3><p>今の家の雨じみ、土地の図面、欲しい部屋の数を聞く。</p></li>
+      <li><p class="dan-when mono">8〜9月<span>2 週</span></p><h3>晴れと雨の日に敷地を見る</h3><p>晴れの日と雨の日に 1 回ずつ。どの壁に雨が当たり、水がどこへ流れるかを見る。</p></li>
+      <li><p class="dan-when mono">9月〜1月<span>5 か月</span></p><h3>風向きを見てから線を引く</h3><p>軒の出と屋根の向きから決める。模型を 2 回つくる。確認申請もこの間に出す。</p></li>
+      <li><p class="dan-when mono">2月〜5月<span>4 か月</span></p><h3>梅雨の前に上棟</h3><p>基礎を打ち、大工が柱と梁を刻む。5 月に上棟し、梅雨入りの前に瓦を葺き終える。</p></li>
+      <li><p class="dan-when mono">6月〜10月<span>5 か月</span></p><h3>梅雨明けに外の漆喰、台風は中の仕事</h3><p>梅雨から台風の時期は、床、天井、建具の中の仕事。外の漆喰は梅雨明けの 7 月に下塗りと中塗り、上塗りは台風の過ぎた 10 月。</p></li>
+      <li><p class="dan-when mono">11月<span>引き渡し</span></p><h3>最初の本降りに、もう一度</h3><p>鍵を渡した後、最初の本降りの日に雨仕舞を見に行く。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 06 会社 -->
+<section class="sec sec-kaisha" id="kaisha" aria-labelledby="h-kaisha">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">06</span>会社</p>
+    <h2 class="h2" id="h-kaisha"><span class="nb">大工 4 人、</span><span class="nb">板金 2 人、</span><br><span class="nb">設計 1 人。</span></h2>
+    <table class="tbl">
+      <caption class="vh">会社の概要</caption>
+      <tbody>
+        <tr><th scope="row">社名</th><td>有限会社 軒先工務店</td></tr>
+        <tr><th scope="row">所在地</th><td>高知県安芸郡雨宮浜町 浜通り 3-12</td></tr>
+        <tr><th scope="row">創業</th><td><span class="mono">1979</span> 年(昭和 54 年)</td></tr>
+        <tr><th scope="row">建設業許可</th><td>高知県知事許可(般-<span class="mono">4</span>)第 <span class="mono">00000</span> 号</td></tr>
+        <tr><th scope="row">人数</th><td><span class="mono">7</span> 人(大工 4・板金 2・設計 1)</td></tr>
+        <tr><th scope="row">建てる家</th><td>年に <span class="mono">5</span> 棟。雨漏りの直しは随時</td></tr>
+        <tr><th scope="row">電話</th><td><a class="tel mono" href="tel:0887000000">0887-00-0000</a>(8 時〜17 時、日曜休み)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 07 相談 -->
+<section class="sec sec-soudan" id="soudan" aria-labelledby="h-soudan">
+  <div class="noki" data-noki="drip">
+    <p class="sec-no"><span class="mono">07</span>相談</p>
+    <h2 class="h2" id="h-soudan"><span class="nb">雨漏りの相談は、</span><br><span class="nb">雨の日に</span><span class="nb">呼んでください。</span></h2>
+    <div class="sou">
+      <p class="sou-lead">どこから雨が入っているか、雨の日なら見て分かる。建てる相談も、直す相談も、ここから。</p>
+      <form class="form" id="form" novalidate>
+        <p class="err-sum" id="eSum" role="alert" hidden></p>
+        <div class="f">
+          <label for="fName">お名前<span class="req">必須</span></label>
+          <input id="fName" name="name" type="text" autocomplete="name" aria-describedby="eName">
+          <p class="err" id="eName" hidden></p>
+        </div>
+        <div class="f">
+          <label for="fTel">電話かメール<span class="req">必須</span></label>
+          <input id="fTel" name="contact" type="text" autocomplete="tel" inputmode="text" aria-describedby="hTel eTel">
+          <p class="hint" id="hTel">どちらか一つ。折り返しの連絡に使う。</p>
+          <p class="err" id="eTel" hidden></p>
+        </div>
+        <div class="f">
+          <label for="fKind">相談の種類</label>
+          <select id="fKind" name="kind">
+            <option>家を建てたい</option>
+            <option>雨漏りを直したい</option>
+            <option>まだ決めていない</option>
+          </select>
+        </div>
+        <div class="f">
+          <label for="fMsg">相談の内容<span class="req">必須</span></label>
+          <textarea id="fMsg" name="msg" rows="5" aria-describedby="eMsg"></textarea>
+          <p class="err" id="eMsg" hidden></p>
+        </div>
+        <button class="send" type="submit">送る</button>
+      </form>
+      <div class="done" id="done" hidden tabindex="-1">
+        <p class="done-big">受け付けました。</p>
+        <p>二日のうちに、大工か設計の者から連絡する。(このページは見本なので、実際には送っていない。)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <p>このページは見本です。会社・施工例・数字は架空のものです。</p>
+  <p class="mono">© NOKISAKI KOMUTEN</p>
+</footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-in">
+    <button class="dlg-close" type="button" id="dlgClose">閉じる</button>
+    <div class="dlg-media" id="dlgMedia"></div>
+    <div class="dlg-body" id="dlgBody"></div>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>

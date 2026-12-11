@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タテイエ建築|大阪・狭小地の木造 3 階建て</title>
+<meta name="description" content="大阪市西区の工務店 タテイエ建築。間口 3.4〜4.8m、14〜20 坪の細長い土地に、木造 3 階建てを年に 9 棟。許容応力度計算・耐震等級 3・準耐火。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 断面の模様(梁の切り口・土・砕石) -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="pBeam" y="14" width="132" height="56" patternUnits="userSpaceOnUse">
+      <rect x="40" y="2" width="34" height="52" fill="#DAD8D3" stroke="#131313" stroke-width="2.2"/>
+      <path d="M40 2 74 54M74 2 40 54" stroke="#131313" stroke-width="1"/>
+    </pattern>
+    <pattern id="pBeamS" y="5" width="64" height="40" patternUnits="userSpaceOnUse">
+      <rect x="20" y="2" width="20" height="36" fill="#DAD8D3" stroke="#131313" stroke-width="1.6"/>
+      <path d="M20 2 40 38M40 2 20 38" stroke="#131313" stroke-width=".8"/>
+    </pattern>
+    <pattern id="pConc" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#C9C6BF"/>
+      <circle cx="4" cy="5" r="1.1" fill="#131313"/><circle cx="15" cy="9" r=".8" fill="#131313"/>
+      <path d="M8 16l3-2 1 3z" fill="none" stroke="#131313" stroke-width=".7"/>
+      <circle cx="19" cy="19" r=".9" fill="#131313"/>
+    </pattern>
+    <pattern id="pGravel" width="26" height="16" patternUnits="userSpaceOnUse">
+      <rect width="26" height="16" fill="#3a332d"/>
+      <path d="M2 12l4-6 5 5zM14 5l5-3 3 6-6 2z" fill="none" stroke="#DAD8D3" stroke-width=".9"/>
+    </pattern>
+  </defs>
+</svg>
+
+<header class="bar">
+  <a class="logo" href="#rf"><b>タテイエ建築</b><small>大阪・狭小地の木造 3 階建て</small></a>
+  <nav class="gnav" aria-label="階の案内">
+    <ul>
+      <li><a href="#rf"><i>RF</i>屋上</a></li>
+      <li><a href="#f3"><i>3F</i>考え方</a></li>
+      <li><a href="#f2"><i>2F</i>間口</a></li>
+      <li><a href="#f1"><i>1F</i>施工例</a></li>
+      <li><a href="#fnd"><i>FND</i>材料</a></li>
+      <li><a href="#gl"><i>GL−</i>流れ</a></li>
+      <li><a class="go" href="#contact">相談する</a></li>
+    </ul>
+  </nav>
+  <span class="glnow" aria-hidden="true">GL+9.42m</span>
+  <a class="go go-s" href="#contact">相談</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mini" aria-label="階の案内を開く"><span>階</span></button>
+</header>
+
+<main id="main">
+
+<!-- ───── RF 屋上 ───── -->
+<section class="lv rf" id="rf" data-floor="rf" aria-labelledby="h-rf">
+  <div class="frame rf-in">
+    <p class="rf-tag"><i>RF</i> ▽GL+9,420 手すり壁の上端</p>
+    <h1 id="h-rf"><span>タテイエ</span><span>建築</span></h1>
+    <p class="lead">間口 3.6m。<br>それでも空は見える。</p>
+    <p class="rf-what">大阪市西区の工務店です。間口 3.4〜4.8m、14〜20 坪の細長い土地に、木造 3 階建てを年に 9 棟。1 軒を縦に切って、上から順に降りるページです。縦も横も実寸ではないので、寸法は数字で、形は案内図で。</p>
+    <figure class="rf-ph ph" style="--r:16/9">
+      <img src="img/hero.jpg" width="1600" height="900" alt="屋上のテラスから見た夕方の町の屋根と空。手前に木のデッキと低い手すり壁" fetchpriority="high">
+    </figure>
+    <a class="down" href="#f3"><span>下へ降りる</span><i aria-hidden="true"></i></a>
+  </div>
+  <div class="frame parapet" aria-hidden="true">
+    <span class="pw pw-l"></span><span class="pw pw-r"></span>
+    <span class="deck"></span><i class="lvp lvp-top" data-level="9.42"></i><i class="lvp lvp-deck" data-level="8.512"></i>
+    <span class="rail rail-l"></span><span class="rail rail-r"></span><span class="hdim"></span>
+    <span class="mark m-top">手すり壁 908+手すり 192(デッキ面から 1,100)</span>
+  </div>
+</section>
+
+<div class="house frame" id="house">
+  <div class="nb nb-l" aria-hidden="true"></div><div class="nb nb-r" aria-hidden="true"></div>
+  <div class="beam" aria-hidden="true"><span></span></div>
+
+  <!-- 屋根 -->
+  <div class="slab slab-roof" data-level="8.32" aria-hidden="true">
+    <div class="r-hatch"><span>屋上ハッチ<br>防水面から立ち上がり 300</span></div><div class="sky-light"><span>天窓</span></div>
+    <svg class="slab-svg" width="100%" height="100%"><rect x="0" y="0" width="100%" height="8" fill="#131313"/><line x1="0" y1="12" x2="100%" y2="12" stroke="#131313" stroke-width="1"/><line x1="0" y1="89%" x2="100%" y2="89%" stroke="#131313" stroke-width="1"/><line x1="0" y1="96%" x2="100%" y2="96%" stroke="#131313" stroke-width="3"/></svg>
+    <span class="sl-lv">▽RFL GL+8,320</span>
+    <span class="sl-note">RFL の上:デッキ 杉 30(根太 45 で浮かせる) / FRP 防水 3 / 合板 12+12 / 断熱 フェノールフォーム 90<br>RFL=合板 28 の上端。下:梁 米松集成材 105×240 / 天井 強化石膏ボード 12.5×2</span>
+  </div>
+
+  <!-- ───── 3F ───── -->
+  <section class="lv room" id="f3" data-floor="f3" data-ch="2,277" data-fh="2,570" aria-labelledby="h-f3">
+    <div class="void" aria-hidden="true">
+      <p class="lux"><b>2,400</b> lx</p>
+      <div class="stair-band"><span>UP<br>13 段</span></div>
+    </div>
+    <div class="body">
+      <header class="fl-h">
+        <p class="fl-no" aria-hidden="true">3F</p>
+        <p class="fl-lv"><span class="lx-t">この階に届く光 <b>2,400 lx</b> <small>(春分の正午・晴れ。自社の計算)</small></span></p>
+        <h2 id="h-f3" data-rv><span class="nw">19 坪の土地は、</span><span class="nw">横でなく縦に</span> <span class="nw">9.42m 使う。</span></h2>
+      </header>
+      <div class="f3-grid">
+        <div class="f3-txt" data-rv>
+          <p>堀江や九条の土地は、間口 2 間半(4.5m)、奥行 14m 前後がよくある形です。横に広げられない分、家を上に積みます。床は 3 枚、屋上を入れて 4 枚。</p>
+          <p>一つの階に部屋をいくつも並べると、廊下だけで間口の半分を取られます。だから一つの階は一つの部屋にして、階段でつなぎます。階段が廊下の代わりです。</p>
+        </div>
+        <ol class="rules" data-rv>
+          <li><b>階段は奥行の真ん中に置く</b>前と後ろを半分ずつに分ければ、どの部屋も廊下なしで階段に面します。</li>
+          <li><b>光を落とす階段は、踏み板だけにする</b>踏み板の間から、天窓の光が下の階まで落ちる。蹴込みを付けるなら、中崎町のように白い壁で返す。蹴上げ 19〜20cm、1 階分で 13〜14 段。</li>
+          <li><b>離れは片側 30cm</b>民法では 50cm ですが、隣の承諾をもらって建てる土地が多い。建物どうしは 60cm。壁の厚さ 15cm と合わせて、間口から 90cm が引かれます。</li>
+        </ol>
+        <figure class="f3-ph ph" style="--r:3/4" data-rv>
+          <img src="img/stairs.jpg" width="900" height="1200" loading="lazy" alt="左右 2 本の鉄板の側桁に木の踏み板だけを載せた階段(蹴込みなし)。白い壁に窓から横の光が当たっている">
+          <figcaption>踏み板は木、支えは左右 2 本の鉄板の側桁。蹴込みがないので、段の間から光が落ちる。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <span class="dim" aria-hidden="true"><i>階高 2,570</i></span>
+  </section>
+
+  <div class="slab" data-level="5.75" aria-hidden="true">
+    <div class="open"></div>
+    <svg class="slab-svg" width="100%" height="100%"><line x1="0" y1="1" x2="100%" y2="1" stroke="#131313" stroke-width="2"/><rect x="0" y="3" width="100%" height="9" fill="#131313"/><line x1="0" y1="14" x2="100%" y2="14" stroke="#131313" stroke-width="1"/><line x1="0" y1="89%" x2="100%" y2="89%" stroke="#131313" stroke-width="1"/><line x1="0" y1="96%" x2="100%" y2="96%" stroke="#131313" stroke-width="2.4"/></svg>
+    <span class="sl-lv">▽3FL GL+5,750</span>
+    <span class="sl-note">床 合板 28 + 梁 米松集成材 105×240 + 天井 強化石膏ボード 12.5 × 2</span>
+  </div>
+
+  <!-- ───── 2F 間口 ───── -->
+  <section class="lv room" id="f2" data-floor="f2" data-ch="2,457" data-fh="2,750" aria-labelledby="h-f2">
+    <div class="void" aria-hidden="true">
+      <p class="lux"><b>820</b> lx</p>
+      <div class="stair-band"><span>UP<br>14 段</span></div>
+    </div>
+    <div class="body">
+      <header class="fl-h">
+        <p class="fl-no" aria-hidden="true">2F</p>
+        <p class="fl-lv"><span class="lx-t">この階に届く光 <b>820 lx</b> <small>(春分の正午・晴れ。自社の計算)</small></span></p>
+        <h2 id="h-f2" data-rv><span class="nw">あなたの土地の</span><span class="nw">間口で、</span><span class="nw">1 階に何が入るか。</span></h2>
+      </header>
+      <div class="maguchi">
+        <div class="mg-ctl" data-rv>
+          <label for="mg" class="mg-lb">あなたの土地の間口</label>
+          <div class="mg-stick">
+          <p class="mg-val"><output id="mg-out" for="mg">3.6</output><small>m</small></p>
+          <input id="mg" type="range" min="2.7" max="5.4" step="0.1" value="3.6" aria-describedby="mg-help">
+          <p class="mg-scale" aria-hidden="true"><span>2.7</span><span>3.6</span><span>4.5</span><span>5.4</span></p>
+          </div>
+          <p id="mg-help" class="mg-help">つまみを動かすか、押してから ← → で 10cm ずつ。</p>
+          <dl class="mg-num">
+            <div><dt>内のり</dt><dd><b id="mg-in">2.70</b>m</dd></div>
+            <div><dt>敷地(奥行 14.0m)</dt><dd><b id="mg-area">50.4</b>m² <small id="mg-tsubo">15.2 坪</small></dd></div>
+          </dl>
+          <p class="mg-calc">内のり = 間口 − 隣との離れ 0.30 × 2 − 壁 0.15 × 2</p>
+          <p class="mg-fit" id="mg-fit" aria-live="polite"><b>軽自動車が 1 台。</b>車の右に 1.07m。ここを通って奥の玄関へ。道の側は門型フレームで開口を取る。階段は奥行の真ん中で折り返し。</p>
+        </div>
+        <figure class="mg-plan" data-rv>
+          <svg id="plan" viewBox="0 0 700 1580" role="img" aria-labelledby="plan-t">
+            <title id="plan-t">1 階の平面図。間口に合わせて幅が変わる</title>
+            <g id="plan-g"></g>
+          </svg>
+          <figcaption>1 階 平面。下が前の道。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <span class="dim" aria-hidden="true"><i>階高 2,750</i></span>
+  </section>
+
+  <div class="slab" data-level="3.00" aria-hidden="true">
+    <div class="open"></div>
+    <svg class="slab-svg" width="100%" height="100%"><line x1="0" y1="1" x2="100%" y2="1" stroke="#131313" stroke-width="2"/><rect x="0" y="3" width="100%" height="9" fill="#131313"/><line x1="0" y1="14" x2="100%" y2="14" stroke="#131313" stroke-width="1"/><line x1="0" y1="89%" x2="100%" y2="89%" stroke="#131313" stroke-width="1"/><line x1="0" y1="96%" x2="100%" y2="96%" stroke="#131313" stroke-width="2.4"/></svg>
+    <span class="sl-lv">▽2FL GL+3,000</span>
+    <span class="sl-note">床 合板 28 + 梁 米松集成材 105×240 + 天井 強化石膏ボード 12.5 × 2</span>
+  </div>
+
+  <!-- ───── 1F 施工例 ───── -->
+  <section class="lv room" id="f1" data-floor="f1" data-ch="2,207" data-fh="2,500" aria-labelledby="h-f1">
+    <div class="void" aria-hidden="true">
+      <p class="lux"><b>260</b> lx</p>
+      <div class="stair-band"><span>UP<br>13 段</span></div>
+    </div>
+    <div class="body">
+      <header class="fl-h">
+        <p class="fl-no" aria-hidden="true">1F</p>
+        <p class="fl-lv"><span class="lx-t">この階に届く光 <b>260 lx</b> <small>(春分の正午・晴れ。自社の計算)</small></span></p>
+        <h2 id="h-f1" data-rv><span class="nw">間口 3.4m から</span> <span class="nw">4.8m まで、</span><span class="nw">建てた 6 軒。</span></h2>
+      </header>
+      <ol class="works" id="works">
+        <li class="w w1" data-rv>
+          <button type="button" class="w-btn" data-w="0" aria-haspopup="dialog">
+            <span class="ph" style="--r:3/4"><img src="img/front.jpg" width="900" height="1200" loading="lazy" alt="両隣に挟まれた間口の狭い 3 階建ての正面。濃い灰の金属の外壁。1 階に軽自動車と、その横に木の玄関戸"></span>
+            <span class="w-no">01</span>
+            <span class="w-t">九条の家</span>
+            <span class="w-d">大阪市西区九条 / 2023 年<br><span class="nw">敷地 60.2m²(18.2 坪)</span>・<span class="nw">間口 4.3m</span> / <span class="nw">延床 108.5m²</span></span>
+            <span class="w-c">軽自動車と玄関戸を、1 階に横並びで。</span>
+          </button>
+        </li>
+        <li class="w w2" data-rv>
+          <button type="button" class="w-btn" data-w="1" aria-haspopup="dialog">
+            <span class="ph" style="--r:3/4"><img src="img/work1.jpg" width="900" height="1200" loading="lazy" alt="角地に建つ白い外壁の 3 階建て。1 階の正面は木の格子"></span>
+            <span class="w-no">02</span>
+            <span class="w-t">玉川の角の家</span>
+            <span class="w-d">大阪市福島区玉川 / 2024 年<br><span class="nw">敷地 61.8m²(18.7 坪)</span>・<span class="nw">間口 4.4m</span> / <span class="nw">延床 112.4m²</span></span>
+            <span class="w-c">角地の 1 階だけ、木の格子で道から隠す。</span>
+          </button>
+        </li>
+        <li class="w w3" data-rv>
+          <button type="button" class="w-btn" data-w="2" aria-haspopup="dialog">
+            <span class="ph" style="--r:4/3"><img src="img/ldk.jpg" width="1200" height="900" loading="lazy" alt="2 階の細長い居間と台所。木の床が奥の窓まで一直線に続く"></span>
+            <span class="w-no">03</span>
+            <span class="w-t">昭和町の家</span>
+            <span class="w-d">大阪市阿倍野区昭和町 / 2022 年<br><span class="nw">敷地 57.0m²(17.2 坪)</span>・<span class="nw">間口 4.1m</span> / <span class="nw">延床 104.0m²</span></span>
+            <span class="w-c">2 階は前の窓から奥の窓まで、仕切りなし。</span>
+          </button>
+        </li>
+        <li class="w w4" data-rv>
+          <button type="button" class="w-btn" data-w="3" aria-haspopup="dialog">
+            <span class="ph" style="--r:3/4"><img src="img/void.jpg" width="900" height="1200" loading="lazy" alt="吹き抜けを見上げた所。白い壁の上に天窓、鉄の細い手すりの付いた木の階段"></span>
+            <span class="w-no">04</span>
+            <span class="w-t">中崎町の家</span>
+            <span class="w-d">大阪市北区中崎町 / 2021 年<br><span class="nw">敷地 48.6m²(14.7 坪)</span>・<span class="nw">間口 3.4m</span> / <span class="nw">延床 89.3m²</span></span>
+            <span class="w-c">天窓 1 枚で、3 つの階を明るくする。</span>
+          </button>
+        </li>
+        <li class="w w5" data-rv>
+          <button type="button" class="w-btn" data-w="4" aria-haspopup="dialog">
+            <span class="ph" style="--r:4/3"><img src="img/work2.jpg" width="1200" height="900" loading="lazy" alt="3 階の寝室。勾配のある白い天井と小さな窓"></span>
+            <span class="w-no">05</span>
+            <span class="w-t">東野田の家</span>
+            <span class="w-d">大阪市都島区東野田町 / 2025 年<br><span class="nw">敷地 66.1m²(20.0 坪)</span>・<span class="nw">間口 4.8m</span> / <span class="nw">延床 118.2m²</span></span>
+            <span class="w-c">道路斜線で切られた屋根を、寝室の天井に。</span>
+          </button>
+        </li>
+        <li class="w w6" data-rv>
+          <button type="button" class="w-btn" data-w="5" aria-haspopup="dialog">
+            <span class="ph" style="--r:4/3"><img src="img/work3.jpg" width="1200" height="900" loading="lazy" alt="玄関の土間に自転車が 2 台。奥に真っすぐ上がる階段と、木の床の廊下"></span>
+            <span class="w-no">06</span>
+            <span class="w-t">寺田町の家</span>
+            <span class="w-d">大阪市天王寺区寺田町 / 2020 年<br><span class="nw">敷地 58.8m²(17.8 坪)</span>・<span class="nw">間口 4.2m</span> / <span class="nw">延床 88.6m²</span></span>
+            <span class="w-c">車は持たない。土間に自転車 2 台。</span>
+          </button>
+        </li>
+      </ol>
+    </div>
+    <div class="garage" aria-hidden="true"><span>車庫<small>1F は道側で切った。奥が室内</small></span></div>
+    <span class="dim" aria-hidden="true"><i>階高 2,500</i></span>
+  </section>
+
+  <div class="slab slab-1f" data-level="0.50" aria-hidden="true">
+    <span class="dodai dd-l w-run"></span><span class="dodai dd-r w-run"></span>
+    <span class="g-floor"><i class="st st1" data-level="0.35"></i><i class="st st2" data-level="0.20"></i><i class="kt kt-l">基礎天端 GL+330</i><i class="kt kt-r"></i><i class="g-doma">車庫の土間 GL+50</i><i class="g-top" data-level="0.05"></i></span>
+    <span class="sl-lv sl-see">奥の床 ▽1FL GL+500</span>
+  </div>
+</div>
+
+<div class="found frame" data-level="0.33">
+  <div class="nb nb-l" aria-hidden="true"></div><div class="nb nb-r" aria-hidden="true"></div>
+  <!-- ───── FND 材料・性能 ───── -->
+  <section class="lv fnd" id="fnd" data-floor="fnd" aria-labelledby="h-fnd">
+    <div class="body">
+      <header class="fl-h">
+        <p class="fl-no" aria-hidden="true">FND</p>
+        <p class="fl-lv"><span>床下 〜 基礎</span></p>
+        <h2 id="h-fnd" data-rv><span class="nw">3 階分の重さを、</span><span class="nw">厚さ 180mm の</span><span class="nw">べた基礎で受ける。</span></h2>
+      </header>
+      <ul class="spec">
+        <li data-rv><span class="sp-k">構造計算</span><b class="sp-v">許容応力度計算</b><span class="sp-d">木造 3 階建ては構造計算が要ります。うちは全棟、許容応力度計算で耐震等級 3 まで確かめます。</span></li>
+        <li data-rv><span class="sp-k">耐震等級</span><b class="sp-v">3</b><span class="sp-d">建築基準法で求める地震の力の 1.5 倍に耐える。上の計算で確かめた値です。</span></li>
+        <li data-rv><span class="sp-k">柱</span><b class="sp-v">桧 120mm 角</b><span class="sp-d">奈良県 吉野の桧。3 階建ての 1 階は、柱にかかる重さが 2 階建ての 1.5 倍ほどになります。</span></li>
+        <li data-rv><span class="sp-k">梁</span><b class="sp-v">米松 集成材</b><span class="sp-d">105mm × 240〜360mm。間口 4.5m の家なら内のり 3.6m を、途中の柱なしで渡します。</span></li>
+        <li data-rv><span class="sp-k">基礎</span><b class="sp-v">べた基礎 180mm</b><span class="sp-d">耐圧版の厚さ 180mm、鉄筋 D13 を 200mm 間隔で上下 2 段。床下にも断熱材を入れて、断熱等級 6(UA 0.46)。</span></li>
+        <li data-rv><span class="sp-k">防火</span><b class="sp-v">準耐火 45 分</b><span class="sp-d">準防火地域の 3 階建て。柱と梁と床を石膏ボードで包み、45 分燃え抜けない作りにします。</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div class="earth">
+<!-- GL 基礎の耐圧版 -->
+<div class="gl-line frame" data-level="0" aria-hidden="true">
+  <svg class="fnd-svg" width="100%" height="100%">
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#pConc)"/>
+    <line x1="0" y1="0" x2="100%" y2="0" stroke="#131313" stroke-width="3"/>
+    <line x1="0" y1="100%" x2="100%" y2="100%" stroke="#131313" stroke-width="3"/>
+  </svg>
+  <span class="gl-mk">▽GL ±0</span>
+  <span class="gl-note">べた基礎 耐圧版 180 / 砕石 150 / 土間 GL+50 から 150 ずつ 3 段で床 GL+500</span>
+</div>
+
+  <!-- ───── GL- 流れ ───── -->
+  <section class="lv gl" id="gl" data-floor="gl" aria-labelledby="h-gl">
+    <div class="frame gl-in">
+      <span class="gravel" aria-hidden="true"></span>
+      <span class="pile p1" aria-hidden="true"></span><span class="pile p2" aria-hidden="true"></span><span class="pile p3" aria-hidden="true"></span>
+      <header class="fl-h">
+        <p class="fl-no" aria-hidden="true">GL−</p>
+        <p class="fl-lv"><span>地面の中 / 柱状改良 φ600</span></p>
+        <h2 id="h-gl" data-rv><span class="nw">最初の相談から</span><span class="nw">鍵まで、</span><span class="nw">13〜14 か月。</span></h2>
+      </header>
+      <ol class="flow">
+        <li data-rv><span class="fw-n">01</span><b><span class="nw">相談と</span><span class="nw">敷地を見る</span></b><span class="fw-t">2 週間</span><p>道の幅、電線の高さ、両隣の窓の位置、北側の空の開き方を測ります。狭い土地ほど、図面の前にここで決まる事が多い。</p></li>
+        <li data-rv><span class="fw-n">02</span><b>地盤調査</b><span class="fw-t">1 日・結果まで 2 週間</span><p>敷地の 4 隅と真ん中、5 か所を調べます。弱ければ柱状改良(土とセメントを混ぜた柱)を入れます。この図の柱がそれです。</p></li>
+        <li data-rv><span class="fw-n">03</span><b>設計</b><span class="fw-t">5 か月</span><p>間取り、許容応力度計算、見積り。模型は 1:50 で、屋根を外して上から覗けるように作ります。</p></li>
+        <li data-rv><span class="fw-n">04</span><b>確認申請</b><span class="fw-t">1〜2 か月</span><p>構造計算の書類を添えて出します。待っている間に、職人の段取りを組みます。</p></li>
+        <li data-rv><span class="fw-n">05</span><b>工事</b><span class="fw-t">6 か月</span><p>地盤改良と基礎で 1 か月。上棟は 1 日。隣の建物とは 60cm ほどしか離れていないので、着工の前に両隣へ挨拶に回ります。</p></li>
+        <li data-rv><span class="fw-n">06</span><b>引き渡し</b><span class="fw-t">1 日</span><p>鍵と一緒に、設計で描いた 1:30 の断面図を刷って渡します。1 年後にもう一度伺います。</p></li>
+      </ol>
+      <span class="pile-cut c1" aria-hidden="true"></span><span class="pile-cut c2" aria-hidden="true"></span><span class="pile-cut c3" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- ───── 底 会社と問い合わせ ───── -->
+  <section class="lv base" id="base" data-floor="base" aria-labelledby="h-base">
+    <div class="frame base-in">
+      <header class="fl-h base-h">
+        <p class="fl-no" aria-hidden="true">地盤</p>
+        <h2 id="h-base" data-rv><span class="nw">設計 4 人、</span><span class="nw">監督 3 人。</span><span class="nw">相談は、</span><span class="nw">土地の図から。</span></h2>
+      </header>
+      <div class="co">
+        <table class="co-t" data-rv>
+          <caption>会社の概要</caption>
+          <tbody>
+            <tr><th scope="row">会社名</th><td>株式会社 タテイエ建築</td></tr>
+            <tr><th scope="row">所在地</th><td>大阪市西区堀江浜町 0-0-0</td></tr>
+            <tr><th scope="row">創業</th><td>2011 年</td></tr>
+            <tr><th scope="row">許可</th><td>建設業許可 大阪府知事 許可(般-0)第 000000 号<br>一級建築士事務所 大阪府知事登録 第 00000 号</td></tr>
+            <tr><th scope="row">人数</th><td>設計 4 人・現場監督 3 人<br>協力の大工 6 人</td></tr>
+            <tr><th scope="row">建てる数</th><td>木造 3 階建て 年に 9 棟</td></tr>
+            <tr><th scope="row">電話</th><td><a href="tel:0600000000">06-0000-0000</a>(9 時〜18 時、水曜休み)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <form class="ask" id="contact" novalidate aria-labelledby="h-ask">
+        <h3 id="h-ask">土地の間口を、まず教えてください。</h3>
+        <p class="ask-sub">間口と奥行が分かれば、1 階に何が入るかを 1 週間で返します。</p>
+        <p class="err-sum" id="err-sum" role="alert" hidden></p>
+        <div class="fld">
+          <label for="f-name">お名前<em>必須</em></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="e-name">
+          <p class="err" id="e-name"></p>
+        </div>
+        <div class="fld">
+          <label for="f-tel">電話かメール<em>必須</em></label>
+          <input id="f-tel" name="contact" type="text" aria-describedby="e-tel">
+          <p class="err" id="e-tel"></p>
+        </div>
+        <div class="fld">
+          <label for="f-msg">相談の内容<em>必須</em></label>
+          <textarea id="f-msg" name="msg" rows="5" aria-describedby="e-msg" placeholder="例:西区で間口 3.8m、奥行 13m の土地を見ています。車は軽を 1 台。"></textarea>
+          <p class="err" id="e-msg"></p>
+        </div>
+        <button class="send" type="submit">送る</button>
+        <p class="note">見本のページなので、実際には送られません。</p>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <p class="done-h">受け付けました。</p>
+        <p>3 日以内に、設計の者から連絡します。(見本のため、実際には送っていません)</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="frame"><p>このページは見本です。会社・施工例・数字は架空のものです。</p><p class="foot-lv" aria-hidden="true">▽GL−1,800 図はここまで。柱状改良の先は GL−4,500</p></div>
+  </footer>
+</div>
+</main>
+
+<!-- 断面の案内図(押すとその階へ) -->
+<nav class="mini" id="mini" aria-label="断面の案内図">
+  <p class="mini-h" aria-hidden="true">断面</p>
+  <div class="mini-b"><svg class="m-lead" aria-hidden="true" focusable="false"></svg>
+  <svg class="msvg" viewBox="-300 -9720 4200 11620" aria-hidden="true" focusable="false">
+    <defs><pattern id="mH" width="160" height="160" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="160" stroke="#131313" stroke-width="40"/></pattern></defs>
+    <rect class="ms-earth" x="-300" y="0" width="4200" height="1900"/>
+    <rect class="bd" data-f="rf" x="300" y="-9420" width="3000" height="1100"/>
+    <rect class="bd" data-f="f3" x="300" y="-8320" width="3000" height="2570"/>
+    <rect class="bd" data-f="f2" x="300" y="-5750" width="3000" height="2750"/>
+    <rect class="bd" data-f="f1" x="300" y="-3000" width="3000" height="2500"/>
+    <rect class="bd" data-f="fnd" x="300" y="-500" width="3000" height="500"/>
+    <rect class="bd" data-f="gl" x="300" y="0" width="3000" height="900"/>
+    <rect class="bd" data-f="base" x="300" y="900" width="3000" height="900"/>
+    <rect class="ms-band" x="450" y="-8320" width="1600" height="2570"/><rect class="ms-band" x="450" y="-5750" width="1600" height="2750"/><rect class="ms-band ms-see" x="450" y="-3000" width="1600" height="2500"/>
+    <rect class="ms-ink" x="2050" y="-8320" width="1100" height="240"/><rect class="ms-ink" x="2050" y="-5750" width="1100" height="240"/><rect class="ms-ink" x="2050" y="-3000" width="1100" height="240"/>
+    <rect class="ms-hatch" x="450" y="-8737" width="350" height="417"/>
+    <line class="ms-thin" x1="450" y1="-8512" x2="3150" y2="-8512"/>
+    <path class="ms-thin" d="M375 -9420V-9612M3225 -9420V-9612M250 -9612H500M3100 -9612H3350"/>
+    <rect class="ms-sky" x="800" y="-8737" width="500" height="417"/>
+    <line class="ms-dash" x1="450" y1="-500" x2="3150" y2="-500"/>
+    <rect class="ms-conc" x="450" y="-50" width="2700" height="50"/>
+    <rect class="ms-ink" x="300" y="-9420" width="150" height="9090"/><rect class="ms-ink" x="3150" y="-9420" width="150" height="9090"/>
+    <rect class="ms-conc" x="300" y="-330" width="150" height="330"/><rect class="ms-conc" x="3150" y="-330" width="150" height="330"/>
+    <rect class="ms-conc" x="300" y="0" width="3000" height="180"/>
+    <rect class="ms-grav" x="300" y="180" width="3000" height="150"/>
+    <rect class="ms-pile" x="360" y="330" width="600" height="1350"/><rect class="ms-pile ms-p2" x="1140" y="330" width="600" height="1350"/><rect class="ms-pile" x="2640" y="330" width="600" height="1350"/>
+    <line class="ms-gl" x1="-300" y1="0" x2="3900" y2="0"/>
+  </svg>
+  <ul>
+    <li class="m-rf"><a href="#rf" data-f="rf"><i>RF</i>屋上</a></li>
+    <li class="m-f3"><a href="#f3" data-f="f3"><i>3F</i>考え方</a></li>
+    <li class="m-f2"><a href="#f2" data-f="f2"><i>2F</i>間口</a></li>
+    <li class="m-f1"><a href="#f1" data-f="f1"><i>1F</i>施工例</a></li>
+    <li class="m-fnd"><a href="#fnd" data-f="fnd"><i>FND</i>材料</a></li>
+    <li class="ms-gl"><a href="#gl" data-f="gl"><i>GL−</i>流れ</a></li>
+    <li class="m-base"><a href="#contact" data-f="base"><i>地盤</i>相談する</a></li>
+  </ul>
+  </div>
+</nav>
+
+<!-- 縦の物差し -->
+<div class="ruler" aria-hidden="true">
+  <div class="r-scale">
+    <span class="r-t" style="--p:0"><i>+9.42</i></span>
+    <span class="r-t" style="--p:.098"><i>RF</i></span>
+    <span class="r-t" style="--p:.327"><i>3F</i></span>
+    <span class="r-t" style="--p:.572"><i>2F</i></span>
+    <span class="r-t" style="--p:.795"><i>1F</i></span>
+    <span class="r-t r-gl" style="--p:.840"><i>GL</i></span>
+    <span class="r-t" style="--p:1"><i>−1.80</i></span>
+    <span class="r-mk"><b>GL+9.42</b><small>m</small></span>
+  </div>
+</div>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg-in">
+    <button class="dlg-x" type="button" aria-label="閉じる"><span>閉じる</span></button>
+    <figure class="dlg-ph ph"><img id="dlg-img" alt="" width="1200" height="900"></figure>
+    <div class="dlg-tx">
+      <p class="dlg-no" id="dlg-no"></p>
+      <h3 id="dlg-t"></h3>
+      <p class="dlg-c" id="dlg-c"></p>
+      <dl class="dlg-dl" id="dlg-dl"></dl>
+      <div class="dlg-p" id="dlg-p"></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

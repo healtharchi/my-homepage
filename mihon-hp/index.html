@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工務店のホームページ 見本 十</title>
+<meta name="claude:search" content="架空の工務店のホームページの見本を十並べた入口のページ。十枚の表紙が五列二段に並び、一枚ずつ色も書体も絵柄も違う。木組みは縦書きと弁柄、一日の光は朝から夕の空の色、黒の注文住宅は暗がりに明かり、町のリフォームは直す前と後、性能と図面は方眼と寸法線、古民家は藍の絵巻、アメリカンスタイルは紺と赤の看板、狭小三階建ては黄色と物差し、雪国は新聞の紙面、雨と軒は降る雨。押すとそれぞれのサイトが開く。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@500&family=Barlow+Condensed:wght@600&family=Cormorant+Garamond:ital,wght@1,400&family=DM+Mono&family=Dela+Gothic+One&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+JP:wght@700&family=Jost:wght@300&family=Oswald:wght@500&family=Shippori+Mincho+B1:wght@400;800&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+Antique:wght@900&family=Zen+Kaku+Gothic+New:wght@400;500;900&family=Zen+Old+Mincho:wght@600&family=Zilla+Slab:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#23221F;color:#ECE8DF}
+body{font-family:"Zen Kaku Gothic New",sans-serif;font-size:14px;line-height:1.7;min-height:100vh;padding:clamp(16px,1.5vw,28px)}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding-bottom:14px}
+h1{font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(22px,1.7vw,30px);line-height:1.3;letter-spacing:.06em}
+header p{font-size:13px;text-align:right;color:#B9B4A8}
+ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:440px;gap:14px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* 一枚の表紙:写真・名前・ひとこと・番号。並べ方は一枚ずつ違う */
+.t{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"ph" "h" "m";height:100%;overflow:hidden;text-decoration:none;background:var(--bg);color:var(--ink);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.t:hover,.t:focus-visible{transform:translateY(-6px)}
+.t:focus-visible{outline:3px solid #ECE8DF;outline-offset:3px}
+.ph{grid-area:ph;position:relative;overflow:hidden;min-height:0}
+.ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.t:hover .ph img,.t:focus-visible .ph img{transform:scale(1.05)}
+h2{grid-area:h;font-size:21px;line-height:1.35;font-weight:700;padding:12px 16px 0}
+.m{grid-area:m;padding:2px 16px 16px}
+.pl{display:block;font-size:12.5px;letter-spacing:.04em}
+.m p{font-size:13px;line-height:1.65;margin-top:6px}
+.no{position:absolute;z-index:3;line-height:1}
+
+/* 01 木組み:生成り、弁柄、縦書き */
+.t1{--bg:#EFEAE0;--ink:#1A1815;grid-template-columns:minmax(0,1fr) 60px;grid-template-areas:"ph h" "m m";grid-template-rows:minmax(0,1fr) auto;font-family:"Shippori Mincho",serif}
+.t1 h2{writing-mode:vertical-rl;font-weight:500;font-size:23px;letter-spacing:.24em;padding:18px 0 0;justify-self:center}
+.t1 h2::after{content:"";display:block;width:14px;height:14px;background:#9B3A25;margin:14px auto 0}
+.t1 .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:no-repeat center bottom/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 120' preserveAspectRatio='none'%3E%3Cpath d='M10 110H290M40 110V62M260 110V62M24 66L150 18L276 66M150 18V110M95 110V40M205 110V40' fill='none' stroke='%23EFEAE0' stroke-width='1.2'/%3E%3C/svg%3E");opacity:.85}
+.t1 .m{border-top:1px solid #1A1815;margin:0 16px;padding:10px 0 16px}
+.t1 .no{right:16px;bottom:16px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:#9B3A25}
+.t1 .m p{padding-right:60px}
+
+/* 02 一日の光:明け方から夕方の空 */
+.t2{--ink:#22201C;background:linear-gradient(180deg,#C5CDD4 0%,#DCD9CF 38%,#EBD5A6 72%,#D9A24B 100%);text-align:center}
+.t2 .ph{margin:44px 34px 0;border-radius:999px 999px 0 0}
+.t2 h2{font-family:"Zen Old Mincho",serif;font-weight:600;font-size:22px;letter-spacing:.1em}
+.t2 .no{left:0;right:0;top:16px;font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.14em}
+.t2 .no::before{content:"05:40 ── "}.t2 .no::after{content:" ── 21:10"}
+
+/* 03 黒:暗がりに明かり */
+.t3{--bg:#0E0D0C;--ink:#E6E0D4;box-shadow:inset 0 0 0 1px rgba(176,141,87,.45)}
+.t3 .ph img{-webkit-mask-image:radial-gradient(circle at var(--mx,62%) var(--my,46%),#000 0,#000 16%,rgba(0,0,0,.16) 58%);mask-image:radial-gradient(circle at var(--mx,62%) var(--my,46%),#000 0,#000 16%,rgba(0,0,0,.16) 58%)}
+.t3 h2{font-family:"Shippori Mincho B1",serif;font-weight:400;font-size:20px;letter-spacing:.34em;padding-top:16px}
+.t3 h2::before{content:"";display:block;width:34px;height:1px;background:#B08D57;margin-bottom:14px}
+.t3 .pl,.t3 .no{color:#B08D57}
+.t3 .no{right:16px;top:16px;font-family:"Jost",sans-serif;font-weight:300;font-size:13px;letter-spacing:.3em}
+.t3 .no::before{content:"GEN — "}
+
+/* 04 リフォーム:直す前と後、判子 */
+.t4{--bg:#F3EEE2;--ink:#1C1B19}
+.t4 .ph{display:grid;grid-template-columns:1fr 1fr}
+.t4 .ph img{min-width:0}
+.t4 .ph img:first-child{filter:saturate(.5) brightness(.92)}
+.t4 .ph::before{content:"";position:absolute;z-index:2;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#D2452A}
+.t4 .ph::after{content:"前　　後";position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);background:#D2452A;color:#F3EEE2;font-family:"Zen Kaku Gothic Antique",sans-serif;font-weight:900;font-size:13px;padding:5px 10px;white-space:pre}
+.t4 h2{font-family:"Zen Kaku Gothic Antique",sans-serif;font-weight:900;font-size:25px;letter-spacing:.04em}
+.t4 .no{right:14px;bottom:14px;width:50px;height:50px;border:2.5px solid #D2452A;border-radius:50%;color:#D2452A;display:grid;place-items:center;font-family:"Oswald",sans-serif;font-weight:500;font-size:20px;transform:rotate(-12deg)}
+.t4 .m p{padding-right:58px}
+
+/* 05 性能と図面:方眼、寸法線 */
+.t5{--ink:#141414;background-color:#F4F3EE;background-image:linear-gradient(rgba(20,20,20,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,20,.07) 1px,transparent 1px);background-size:20px 20px}
+.t5 .ph{margin:40px 20px 26px;overflow:visible;outline:1px solid #141414;outline-offset:6px}
+.t5 .ph::after{content:"UA 0.20 ／ C 0.2";position:absolute;left:0;right:0;bottom:-24px;height:14px;border-left:1.5px solid #E8501A;border-right:1.5px solid #E8501A;background:linear-gradient(90deg,#E8501A 0 22%,transparent 22% 78%,#E8501A 78%) center/100% 1.5px no-repeat;color:#E8501A;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:11px;line-height:14px;text-align:center}
+.t5 h2{font-family:"IBM Plex Sans JP",sans-serif;font-weight:700;font-size:21px}
+.t5 .pl,.t5 .no{font-family:"IBM Plex Mono","IBM Plex Sans JP",monospace}
+.t5 .no{left:20px;top:12px;font-weight:500;font-size:12px;letter-spacing:.08em}
+.t5 .no::before{content:"FIG. "}
+
+/* 06 古民家:藍の絵巻、縦書き */
+.t6{--bg:#EDE6D6;--ink:#1B1917;grid-template-columns:minmax(0,1fr) 58px;grid-template-areas:"ph h" "m m";grid-template-rows:minmax(0,1fr) auto;font-family:"Shippori Mincho",serif}
+.t6 .ph{margin:22px 0 14px;border-top:3px double #1B1917;border-bottom:3px double #1B1917}
+.t6 .ph img{filter:sepia(.28) contrast(1.04);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+.t6 h2{writing-mode:vertical-rl;background:#27405E;color:#EDE6D6;font-weight:800;font-size:19px;line-height:58px;letter-spacing:.14em;padding:16px 0 0;margin:22px 0 14px}
+.t6 .no{left:14px;top:36px;writing-mode:vertical-rl;font-weight:800;font-size:15px;color:#27405E;letter-spacing:.2em}
+.t6 .no::after{content:"之巻"}
+
+/* 07 アメリカン:紺と赤の看板、板張り、色の札 */
+.t7{--ink:#1D2A3A;grid-template-rows:auto minmax(0,1fr) auto auto;grid-template-areas:"s" "ph" "h" "m";background:#F2EBDD repeating-linear-gradient(180deg,transparent 0 15px,rgba(29,42,58,.1) 15px 16px)}
+.t7 .no{position:static;grid-area:s;background:#1D2A3A;color:#F2EBDD;font-family:"Zilla Slab",serif;font-weight:700;font-size:13px;letter-spacing:.2em;padding:11px 16px 9px;border-bottom:4px solid #B5382A;line-height:1.2}
+.t7 .no::after{content:"  HAWTHORNE BUILDERS";white-space:pre}
+.t7 .ph{margin:14px 16px 0;border:5px solid #FBF7EE;box-shadow:0 0 0 1px rgba(29,42,58,.3)}
+.t7 h2{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:20px;letter-spacing:.02em}
+.t7 .pl::after{content:"";display:inline-block;vertical-align:-2px;margin-left:10px;width:12px;height:12px;border-radius:50%;background:#1D2A3A;box-shadow:16px 0 0 #B5382A,32px 0 0 #7C9A8E}
+
+/* 08 狭小三階:黄色、物差し、細い家 */
+.t8{--bg:#DAD8D3;--ink:#131313}
+.t8 .ph{background:repeating-linear-gradient(45deg,transparent 0 7px,rgba(19,19,19,.22) 7px 8px);border-bottom:6px solid #2B2622}
+.t8 .ph img{width:44%;margin:16px auto 0;height:calc(100% - 16px);border:3px solid #131313;border-bottom:0;position:relative;z-index:1}
+.t8 .ph::before{content:"";position:absolute;left:14px;top:16px;bottom:0;width:11px;border-left:2px solid #131313;background:repeating-linear-gradient(180deg,#131313 0 2px,transparent 2px 22px)}
+.t8 .ph::after{content:"GL+9.42";position:absolute;left:30px;top:10px;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:15px;background:#EFC000;padding:1px 6px}
+.t8 h2{font-weight:900;font-size:23px}
+.t8 h2 b{background:linear-gradient(transparent 58%,#EFC000 58%)}
+.t8 .no{right:14px;top:12px;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:40px}
+
+/* 09 雪国:新聞の紙面 */
+.t9{--bg:#E8E3D6;--ink:#161514;grid-template-columns:minmax(0,1fr) 70px;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"h h" "ph k" "m m";font-family:"Shippori Mincho",serif}
+.t9 h2{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:22px;letter-spacing:.12em;text-align:center;padding:12px 0 8px;margin:0 14px;border-bottom:4px double #161514}
+.t9 .ph{margin:12px 0 0 14px}
+.t9 .ph img{filter:grayscale(1) contrast(1.15)}
+.t9 .k{grid-area:k;writing-mode:vertical-rl;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:21px;line-height:1.4;letter-spacing:.06em;padding:12px 0 0;margin:0 auto;white-space:nowrap}
+.t9 .k i{font-style:normal;color:#C5311D}
+.t9 .m{margin:10px 14px 0;padding:8px 0 14px;border-top:1px solid #161514}
+.t9 .no{right:14px;top:17px;font-size:11px;font-weight:500}
+.t9 .no::before{content:"第"}.t9 .no::after{content:"号"}
+
+/* 10 雨と軒:降る雨、深い軒、雨水の目盛り */
+.t10{--bg:#E6EAE8;--ink:#1B2327}
+.t10::before{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:repeating-linear-gradient(100deg,transparent 0 22px,rgba(27,35,39,.2) 22px 23px);background-size:200% 200%;animation:ame .9s linear infinite}
+@keyframes ame{to{background-position:-23.4px 132px}}
+.t10 .ph{margin:46px 34px 0 46px;overflow:visible}
+.t10 .ph::before{content:"";position:absolute;z-index:3;left:-30px;right:-22px;top:-7px;height:7px;background:#1B2327}
+.t10 .ph::after{content:"138 L";position:absolute;z-index:3;right:0;bottom:8px;background:#E6EAE8;font-family:"Azeret Mono",monospace;font-weight:500;font-size:12px;padding:2px 8px}
+.t10 h2{font-family:"Shippori Mincho",serif;font-size:22px;letter-spacing:.08em;padding-left:46px}
+.t10 .m{padding-left:46px}
+.t10 .pl{color:#23685A}
+.t10 .no{left:14px;top:46px;bottom:16px;width:16px;border:2px solid #1B2327;border-top:0;background:linear-gradient(0deg,#2F8674 0 62%,transparent 62%);overflow:hidden;text-indent:-99px}
+
+@media (min-width:1400px){ol{grid-auto-rows:max(400px,calc((100vh - 150px)/2))}}
+@media (max-width:1399px){ol{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1000px){ol{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){ol{grid-template-columns:1fr;grid-auto-rows:420px}header{display:block}header p{text-align:left;margin-top:8px}}
+@media (prefers-reduced-motion:reduce){.t,.ph img{transition:none}.t:hover,.t:focus-visible{transform:none}.t10::before{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>工務店のホームページ 見本 十</h1>
+  <p>会社も数字も架空です。表紙を押すと、それぞれのページが開きます。</p>
+</header>
+<main>
+<ol>
+  <li><a class="t t1" href="01-kigumi/index.html">
+    <div class="ph"><img src="01-kigumi/img/hero.jpg" alt="樋ノ口工務店の最初の写真。木の平屋の外観"></div>
+    <h2>樋ノ口工務店</h2>
+    <div class="m"><span class="pl">長野・木組みの新築</span><p>立面図の線が写真に変わる。送ると骨組み百十五本が組み上がる。</p></div>
+    <span class="no">No.01</span>
+  </a></li>
+  <li><a class="t t2" href="02-hikari/index.html">
+    <div class="ph"><img src="02-hikari/img/hero.jpg" alt="ひなた建築舎の最初の写真。朝の光が入る家"></div>
+    <h2>ひなた建築舎</h2>
+    <div class="m"><span class="pl">岡山・光で設計する家</span><p>明け方から夜まで、送ると時刻が進み、地の色と窓の影が変わる。</p></div>
+    <span class="no">02</span>
+  </a></li>
+  <li><a class="t t3" href="03-gen/index.html">
+    <div class="ph"><img src="03-gen/img/hero.jpg" alt="玄建築工房の最初の写真。夕暮れの黒い外壁の家"></div>
+    <h2>玄建築工房</h2>
+    <div class="m"><span class="pl">神奈川・黒の注文住宅</span><p>マウスが明かりになって、暗い写真を照らす。</p></div>
+    <span class="no">03</span>
+  </a></li>
+  <li><a class="t t4" href="04-maruya/index.html">
+    <div class="ph"><img src="04-maruya/img/k-before.jpg" alt="まるや工務店の写真。直す前の台所"><img src="04-maruya/img/k-after.jpg" alt="直した後の台所"></div>
+    <h2>まるや工務店</h2>
+    <div class="m"><span class="pl">東京・町のリフォーム</span><p>直す前と後を線で見比べる。間取りが動き、見積書に判子が押される。</p></div>
+    <span class="no">04</span>
+  </a></li>
+  <li><a class="t t5" href="05-shirakaba/index.html">
+    <div class="ph"><img src="05-shirakaba/img/hero.jpg" alt="白樺設計工務の最初の写真。雪の中の家"></div>
+    <h2>白樺設計工務</h2>
+    <div class="m"><span class="pl">北海道・性能と図面</span><p>壁が九つの層に分かれる。外の気温を動かして、二軒の家を比べる。</p></div>
+    <span class="no">05</span>
+  </a></li>
+  <li><a class="t t6" href="06-yui/index.html">
+    <div class="ph"><img src="06-yui/img/hero.jpg" alt="結 古民家再生舎の最初の写真。直した古い民家"></div>
+    <h2>結 古民家再生舎</h2>
+    <div class="m"><span class="pl">京都・古民家の再生</span><p>右から左へ進む絵巻。写真は墨がにじむように現れる。</p></div>
+    <span class="no">六</span>
+  </a></li>
+  <li><a class="t t7" href="07-porch/index.html">
+    <span class="no">07</span>
+    <div class="ph"><img src="07-porch/img/hero.jpg" alt="ホーソン ビルダーズの最初の写真。屋根つきのポーチがある板張りの家"></div>
+    <h2>ホーソン ビルダーズ</h2>
+    <div class="m"><span class="pl">千葉・アメリカンスタイル</span><p>ガレージの戸が上がって始まる。色の札を押すと、外壁が塗り替わる。</p></div>
+  </a></li>
+  <li><a class="t t8" href="08-danmen/index.html">
+    <div class="ph"><img src="08-danmen/img/hero.jpg" alt="タテイエ建築の最初の写真。細長い三階建ての屋上"></div>
+    <h2><b>タテイエ建築</b></h2>
+    <div class="m"><span class="pl">大阪・狭小の三階建て</span><p>ページ全体が一枚の断面図。屋上から基礎まで降り、間口を変えて試す。</p></div>
+    <span class="no">08</span>
+  </a></li>
+  <li><a class="t t9" href="09-shinbun/index.html">
+    <h2>つばくろ建設</h2>
+    <div class="ph"><img src="09-shinbun/img/hero.jpg" alt="つばくろ建設の最初の写真。雪を載せた家"></div>
+    <span class="k" aria-hidden="true">雪下ろし、<i>今年もせず。</i></span>
+    <div class="m"><span class="pl">新潟・雪国の新聞</span><p>縦書きの紙面が刷り上がる。積雪計で、屋根に載る雪の重さを量る。</p></div>
+    <span class="no">九</span>
+  </a></li>
+  <li><a class="t t10" href="10-ame/index.html">
+    <div class="ph"><img src="10-ame/img/hero.jpg" alt="軒先工務店の最初の写真。雨の日の、軒の深い瓦屋根の平屋"></div>
+    <h2>軒先工務店</h2>
+    <div class="m"><span class="pl">高知・雨と深い軒</span><p>ページに雨が降る。軒の出を動かして、壁がどこまで濡れるかを見る。</p></div>
+    <span class="no">10</span>
+  </a></li>
+</ol>
+</main>
+<script>
+// 03 の表紙だけ:マウスの位置が明かりになる
+(function(){var t=document.querySelector('.t3');if(!t)return;var p=t.querySelector('.ph');
+t.addEventListener('pointermove',function(e){var r=p.getBoundingClientRect();
+p.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');p.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');});})();
+</script>
+</body>
+</html>
