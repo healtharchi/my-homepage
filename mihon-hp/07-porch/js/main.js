@@ -5,7 +5,7 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-  const RMQ = '(prefers-reduced-motion: reduce)';
+  const RMQ = 'not all';
 
   /* ---------- 動きを減らす設定 ---------- */
   let reduced = null;

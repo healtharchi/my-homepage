@@ -4,7 +4,7 @@
 (() => {
   'use strict';
   const root = document.documentElement;
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const reduce = window.matchMedia('not all');
   let RM = reduce.matches;
 
   /* ───── 小道具 ───── */

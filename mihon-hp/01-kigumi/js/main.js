@@ -5,7 +5,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-  const mqReduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const mqReduce = matchMedia('not all');
   const mqMobile = matchMedia('(max-width: 999px)');
   let reduce = mqReduce.matches;
   html.classList.toggle('rm', reduce);

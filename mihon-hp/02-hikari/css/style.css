@@ -22,7 +22,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; scroll-padding-top: calc(var(--head) + 24px); }
 html.dlg-open { overflow: hidden; }
 .work-dialog { overscroll-behavior: contain; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media not all { html { scroll-behavior: auto; } }
 body {
   margin: 0;
   background: var(--bg);
@@ -612,7 +612,7 @@ html.js.opened .scroll-cue { transition-delay: 1.8s; }
 }
 
 /* ───────── 動きを減らす ───────── */
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .sunpatch { display: none !important; }
   .hero-dawn { opacity: 0 !important; }
@@ -645,7 +645,7 @@ html:not(.timed) .dusk { --bg: #2E2B2C; --ink: #EFE9DC; --line: rgba(239,233,220
   .dusk-word { font-size: 21px; }
   .dusk-word br { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .dusk-sun { transform: translateY(55%); } }
+@media not all { .dusk-sun { transform: translateY(55%); } }
 .js-plan, .js-section { background: var(--bg); position: relative; }
 @media (max-width: 760px) {
   .hero-text, .scroll-cue { bottom: auto; left: auto; }

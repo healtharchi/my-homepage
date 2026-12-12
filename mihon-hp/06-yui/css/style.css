@@ -562,7 +562,7 @@ html.unrolled .unroll{display:none!important}
 }
 
 /* 動きを減らす設定 */
-@media (prefers-reduced-motion:reduce){
+@media not all{
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .unroll{display:none!important}

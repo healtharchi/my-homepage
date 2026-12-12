@@ -7,7 +7,7 @@
 
   /* ---------- 動きを減らす設定(毎回たずねる。差し替えにも効く) ---------- */
   function wantsLess() {
-    try { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) { return false; }
+    try { return !!(window.matchMedia && window.matchMedia('not all').matches); } catch (e) { return false; }
   }
   function applyRM() {
     if (wantsLess() && !html.classList.contains('rm')) {
@@ -17,7 +17,7 @@
     }
   }
   applyRM();
-  try { window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', applyRM); } catch (e) {}
+  try { window.matchMedia('not all').addEventListener('change', applyRM); } catch (e) {}
 
   function isWide() { return window.innerWidth >= 901; }
 

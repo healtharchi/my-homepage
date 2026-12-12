@@ -3,7 +3,7 @@
   'use strict';
   var NS = 'http://www.w3.org/2000/svg';
   var INK = '#141414', ACC = '#E8501A', PAPER = '#F4F3EE';
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = window.matchMedia('not all').matches;
   var mqMobile = window.matchMedia('(max-width: 900px)');
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };

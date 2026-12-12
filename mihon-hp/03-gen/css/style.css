@@ -457,7 +457,7 @@ html.is-locked{overflow:hidden}
 }
 
 /* ───────── 動きを減らす設定 ───────── */
-@media (prefers-reduced-motion:reduce){
+@media not all{
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html.js .hero__line,html.js .seam__line,html.js .num__line,html.js .flow__step::after{transform:none!important}

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var root = document.documentElement;
-  var mqReduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var mqReduce = window.matchMedia('not all');
   var reduced = mqReduce.matches;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };

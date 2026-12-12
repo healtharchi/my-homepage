@@ -723,7 +723,7 @@ html.js .nagare.in .tl__s { opacity: 1; transform: none; }
 }
 
 /* ───── 動きを減らす ───── */
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html.js .el { opacity: 0; }

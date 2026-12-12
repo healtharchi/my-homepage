@@ -5,7 +5,7 @@
   const $ = (s, el = d) => el.querySelector(s);
   const $$ = (s, el = d) => [...el.querySelectorAll(s)];
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-  const rmMQ = matchMedia('(prefers-reduced-motion: reduce)');
+  const rmMQ = matchMedia('not all');
   const wideMQ = matchMedia('(min-width: 1100px)');
   let rm = rmMQ.matches;
   const setRM = () => { rm = rmMQ.matches; root.classList.toggle('rm', rm); };

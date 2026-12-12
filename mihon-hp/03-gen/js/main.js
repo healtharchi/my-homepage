@@ -3,7 +3,7 @@
   'use strict';
 
   var root = document.documentElement;
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]still\b/.test(location.search);
+  var reduced = window.matchMedia('not all').matches || /[?&]still\b/.test(location.search);
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
   var easeIO = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };

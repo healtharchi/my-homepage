@@ -7,7 +7,7 @@
   function $$(s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); }
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
 
-  var mqRM = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var mqRM = window.matchMedia('not all');
   var mqSP = window.matchMedia('(max-width: 820px), (max-height: 500px)');
   var RM = !!mqRM.matches;
   html.classList.toggle('rm', RM);
